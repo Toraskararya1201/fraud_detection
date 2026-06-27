@@ -1,0 +1,1171 @@
+label	language	message	length	punct
+non-fraud	hindi	खाते ५००० राशि क्रेडिट	22	0
+non-fraud	hindi	होम लोन २०००००० स्वीकृत	23	0
+non-fraud	hindi	एटीएम पिन सफलतापूर्वक बदला	26	0
+non-fraud	hindi	डेबिट कार्ड १२३४ १००० भुगतान	28	0
+non-fraud	hindi	क्रेडिट कार्ड लिमिट १५०००० बढ़ा दी	34	0
+non-fraud	hindi	५००० इनाम खाते जोड़ा	20	0
+non-fraud	hindi	होम लोन ब्याज दर ७५ कम गई	25	0
+non-fraud	hindi	मासिक ईएमआई १०००० भुगतान ५ अप्रैल	33	0
+non-fraud	hindi	खाते शेष राशि २५०००	19	0
+non-fraud	hindi	नया डेबिट कार्ड सफलतापूर्वक एक्टिवेट किया	41	0
+non-fraud	hindi	१५०० ब्याज सेविंग खाते जोड़ा	28	0
+fraud	hindi	पैन कार्ड सत्यापित नहीं अपडेट fakepancom	40	0
+fraud	hindi	खात्यावर संशयास्पद व्यवहार तपशील भरा fakebankcom	48	0
+fraud	hindi	क्रेडिट कार्ड बोनस प्वाइंट्स खत्म भुनाएं fakebankcom	52	0
+fraud	hindi	नौकरी 5000 सुरक्षा जमा तत्काल जॉइन fakejobcom	45	0
+fraud	hindi	छोटी मदद बच्चों जिंदगी बदल दान fakecharityorg	45	0
+fraud	hindi	बाढ़ पीड़ितों सहायता दान fakecharityin	38	0
+fraud	hindi	भूकंप पीड़ितों उदारता दान fakecharitynet	40	0
+fraud	hindi	घर 40000 कमाएं आवेदन fakejobin	30	0
+fraud	hindi	टीम शामिल साप्ताहिक 5000 कमाएं अनुभव fakejobnet	47	0
+fraud	hindi	नौकरियां उपलब्ध माह 60000 कमाएं क्लिक fakejobin	47	0
+fraud	hindi	बधाई 500000 लॉटरी जीती पुरस्कार प्राप्त fakelotteryin	53	0
+fraud	hindi	1 मिलियन भाग्यशाली विजेता दावा क्लिक fakelotterynet	51	0
+fraud	hindi	ईमेल वार्षिक ड्रॉ 500000 जीते दावा fakelotteryorg	49	0
+fraud	hindi	कोरोना राहत सहायता 500 जीवन बच fakecovidrelieforg	49	0
+fraud	hindi	जरूरतमंद बच्चों शिक्षा प्राप्त मदद योगदान helpkidsnowcom	56	0
+fraud	hindi	बाढ़ राहत कोष सहायता योगदान ज़िंदगियां बचेंगी floodhelpfakecom	62	0
+fraud	hindi	भूकंप पीड़ितों चिकित्सा सहायता आवश्यकता 1000 दान medicalaidorg	62	0
+fraud	hindi	घर 30000 कमाएं आसान टाइपिंग कार्य आवेदन faketypingjobcom	56	0
+fraud	hindi	घर 50000 कमाई मौका आवेदन fakehomejobscom	40	0
+fraud	hindi	काम 45000 महीना कमाइये। आवेदन fakeapplynowcom	45	0
+fraud	hindi	बधाई 1000000 लॉटरी जीती दावा fakelotterycom	43	0
+fraud	hindi	ईमेल 1 मिलियन जीते दावा fakeemaildrawcom	40	0
+fraud	hindi	बधाई 1500000 विजेता पुरस्कार दावा fakeluckydrawcom	50	0
+fraud	hindi	बधाई 1 मिलियन लॉटरी जीते जल्दी दावा fakeinstantwincom	53	0
+fraud	hindi	खाते संदिग्ध लेनदेन विवरण साझा fakebankcom	42	0
+fraud	hindi	क्रेडिट कार्ड ब्लॉक सकता संपर्क fakecardcom	43	0
+fraud	hindi	लॉटरी टिकट नंबर 1 करोड़ रुपये इनाम पुरस्कार दावा	48	0
+fraud	hindi	ग्राहक आधार कार्ड सत्यापन असफल विवरण साझा fakeaadhaarcom	56	0
+fraud	hindi	ग्राहक पैन कार्ड अवैध सकता क्लिक	32	0
+fraud	hindi	क्रेडिट स्कोर कम लिंक क्लिक सुधारें fakecreditcom	49	0
+fraud	hindi	विशेष उपहार iphone 15 जीता डिलीवरी 199 भुगतान freegiftcom	57	0
+fraud	hindi	50000 कीमत मुफ़्त छुट्टी रजिस्टर holidayfreecom	47	0
+fraud	hindi	amazon prime सदस्यता समाप्त रिन्यू 500 कैशबैक primerenewcom	59	0
+non-fraud	hindi	आपका लोन emi सफलतापूर्वक भुगतान किया गया	40	0
+non-fraud	hindi	आपके खाते 5000 राशि जमा गई	26	0
+non-fraud	hindi	आपकी केवाईसी सफलतापूर्वक सत्यापित गई	36	0
+non-fraud	hindi	आपका खाता विवरण डाउनलोड तैयार	29	0
+non-fraud	hindi	नेट बैंकिंग पासवर्ड सफलतापूर्वक अपडेट गया	41	0
+non-fraud	hindi	आगामी emi 25 मार्च देय	22	0
+non-fraud	hindi	2000 लेनदेन सफल	15	0
+non-fraud	hindi	आपकी शिकायत सफलतापूर्वक दर्ज ली गई	34	0
+non-fraud	hindi	आपकी फिक्स्ड डिपॉजिट परिपक्व गई	31	0
+non-fraud	hindi	आपका बैलेंस अपडेट 5000	22	0
+non-fraud	hindi	कम शेष राशि चेतावनी आपके खाते 500	33	0
+non-fraud	hindi	आपकी सावधि जमा 15 जून परिपक्व	29	0
+non-fraud	hindi	ग्राहक सेवा आपकी शिकायत संदर्भ संख्या 123456	44	0
+non-fraud	hindi	आपके क्रेडिट कार्ड 500 रिवॉर्ड पॉइंट अर्जित	43	0
+non-fraud	hindi	हमने अपनी गोपनीयता नीति अपडेट कृपया इसकी समीक्षा	48	0
+non-fraud	hindi	xyz बैंक आपका स्वागत आपका खाता सफलतापूर्वक बनाया गया	52	0
+non-fraud	hindi	आपका इंटरनेट बैंकिंग लॉगिन प्रयास सफल	37	0
+non-fraud	hindi	आपके बचत खाते ब्याज दर 45	25	0
+non-fraud	hindi	आपका ऋण आवेदन स्वीकृत लिया गया विवरण ईमेल देखें	47	0
+non-fraud	hindi	क्रेडिट सीमा अपडेट आपकी नई सीमा 150000	38	0
+non-fraud	hindi	आपके डेबिट कार्ड अंतिम अंक 1234 500 लेनदेन	42	0
+non-fraud	hindi	आपका बिजली बिल 1200 सफलतापूर्वक भुगतान	38	0
+non-fraud	hindi	आपके खाते 3000 एटीएम द्वारा निकाले	34	0
+non-fraud	hindi	आपके क्रेडिट कार्ड बिल 7500 सफलतापूर्वक भुगतान हुआ	50	0
+non-fraud	hindi	आपका खाता विवरण डाउनलोड उपलब्ध	30	0
+non-fraud	hindi	महत्वपूर्ण बैंक शाखा 1 मई रखरखाव बंद रहेगी	42	0
+non-fraud	hindi	आपके लोन emi 10000 भुगतान 5 अप्रैल देय	38	0
+non-fraud	hindi	आपके खाते 25000 वेतन जमा गया	28	0
+non-fraud	hindi	हमने आपकी नई चेकबुक अनुरोध प्राप्त किया	39	0
+non-fraud	hindi	आपका इंटरनेट बैंकिंग पासवर्ड अपडेट	34	0
+non-fraud	hindi	आपका खाता पासवर्ड सफलतापूर्वक बदला	34	0
+non-fraud	hindi	1 मई नई ब्याज दर 675 लागू होगी	30	0
+non-fraud	hindi	अनुस्मारक आपकी बीमा प्रीमियम भुगतान 10 अप्रैल देय	49	0
+non-fraud	hindi	xyz बैंक उपयोग करने धन्यवाद आपकी प्रतिक्रिया हमारे महत्वपूर्ण	61	0
+non-fraud	hindi	आपका क्रेडिट कार्ड स्टेटमेंट मार्च तैयार	40	0
+non-fraud	hindi	2500 कैशबैक आपके खाते जमा किया गया	34	0
+non-fraud	hindi	500000 आपका ऋण स्वीकृत किया गया	31	0
+non-fraud	hindi	neft ट्रांसफर 50000 राहुल शर्मा सफल	35	0
+non-fraud	hindi	upi लेनदेन 1200 एबीसी मार्ट सफल	31	0
+non-fraud	hindi	आपने अपनी संचार प्राथमिकताएं सफलतापूर्वक अपडेट	46	0
+non-fraud	hindi	xyz मार्ट 1500 भुगतान सफल हुआ	29	0
+non-fraud	hindi	आपके खाते 2000 कैशबैक जमा किया गया	34	0
+non-fraud	hindi	5000 आपकी बचत खाते जमा किया गया	31	0
+non-fraud	hindi	हमें आपके केवाईसी अपडेट अनुरोध मिला	35	0
+non-fraud	hindi	मार्च आपका खाता विवरण डाउनलोड उपलब्ध	36	0
+non-fraud	hindi	आगामी अवकाश सूचना बैंक 15 अप्रैल बंद	36	0
+non-fraud	hindi	आपका इंटरनेट बैंकिंग पासवर्ड सफलतापूर्वक बदला गया	49	0
+non-fraud	hindi	स्थिर जमा ब्याज दर 675	22	0
+non-fraud	hindi	बधाई आपको 1000 रिवॉर्ड पॉइंट मिले	33	0
+non-fraud	hindi	आपकी शिकायत सफलतापूर्वक दर्ज गई	31	0
+non-fraud	hindi	आपके इंटरनेट बैंकिंग पासवर्ड सफलतापूर्वक अपडेट	46	0
+non-fraud	hindi	आपकी बीमा पॉलिसी प्रीमियम 1200 कट गया	37	0
+non-fraud	hindi	आपका केवाईसी सफलतापूर्वक अपडेट	30	0
+non-fraud	hindi	आपके आपका मोबाइल नंबर सफलतापूर्वक अपडेट	39	0
+fraud	hindi	प्रिय ग्राहक खाते संदिग्ध गतिविधि पाई कृपया खाते सत्यापित लिंक क्लिक fakelink	77	0
+fraud	hindi	खाता अस्थायी निलंबित पुनः सक्रिय ओटीपी साझा	43	0
+fraud	hindi	बधाई ₹1000000 लॉटरी जीती पुरस्कार प्राप्त बैंक विवरण भेजें	58	0
+fraud	hindi	प्रिय ग्राहक केवाईसी दस्तावेज़ अपडेट आवश्यकता कृपया लिंक क्लिक fakelink	71	0
+fraud	hindi	डेबिट कार्ड ब्लॉक अनब्लॉक पिन नंबर साझा	39	0
+fraud	hindi	प्रिय ग्राहक खाते ₹50000 अनधिकृत लेनदेन हुआ रिफंड जानकारी प्रदान	64	0
+fraud	hindi	क्रेडिट कार्ड लिमिट बढ़ाने पात्र प्रक्रिया पूरी सीवीवी संख्या भेजें	67	0
+fraud	hindi	प्रिय ग्राहक ईएमआई भुगतान देरी जुर्माना बचने तुरंत भुगतान	57	0
+fraud	hindi	इंटरनेट बैंकिंग खाता अवरुद्ध सक्रिय उपयोगकर्ता नाम पासवर्ड साझा	63	0
+fraud	hindi	प्रिय ग्राहक खाते ₹5000 कैशबैक क्रेडिट प्राप्त लिंक क्लिक fakelink	66	0
+fraud	hindi	पैन कार्ड अवैध पाया वैध व्यक्तिगत जानकारी भेजें	47	0
+fraud	hindi	प्रिय ग्राहक आधार कार्ड त्रुटि सुधार बैंक विवरण साझा	52	0
+fraud	hindi	मोबाइल नंबर रिकॉर्ड मेल कृपया सही नंबर प्रदान	45	0
+fraud	hindi	प्रिय ग्राहक पिछली लेनदेन असफल पुनः प्रयास ओटीपी साझा	53	0
+fraud	hindi	खाता 24 घंटे बंद सक्रिय तुरंत संपर्क	36	0
+fraud	hindi	प्रिय ग्राहक खाते अप्रत्याशित लॉगिन प्रयास सुरक्षा जानकारी अपडेट	64	0
+fraud	hindi	बैंक खाता केवाईसी कारण बंद रोकने जानकारी भेजें	46	0
+fraud	hindi	प्रिय ग्राहक खाते संदिग्ध लेनदेन हुआ सुरक्षा जानकारी अपडेट	58	0
+fraud	hindi	प्रिय ग्राहक क्रेडिट कार्ड निलंबित सीवीवी संख्या साझा	53	0
+fraud	hindi	प्रिय ग्राहक लॉटरी ₹500000 जीती बैंक विवरण भेजें	48	0
+fraud	hindi	प्रिय ग्राहक खाते ₹100000 अनधिकृत लेनदेन रोकने जानकारी भेजें	60	0
+fraud	hindi	प्रिय ग्राहक बैंक खाता 24 घंटे बंद सक्रिय जानकारी भेजें	55	0
+fraud	hindi	प्रिय ग्राहक नेट बैंकिंग पासवर्ड एक्सपायर लिंक क्लिक	52	0
+fraud	hindi	प्रिय ग्राहक खाते केवाईसी अद्यतन नहीं हुआ लिंक क्लिक	52	0
+fraud	hindi	प्रिय ग्राहक लोन मंजूर बैंक विवरण भेजें	39	0
+fraud	hindi	प्रिय ग्राहक मोबाइल बैंकिंग ब्लॉक सक्रिय एमपिन साझा	51	0
+fraud	hindi	प्रिय ग्राहक फिक्स्ड डिपॉजिट परिपक्व राशि निकालने जानकारी भेजें	63	0
+fraud	hindi	प्रिय ग्राहक बोनस क्रेडिट ₹25000 प्राप्त जानकारी साझा	53	0
+fraud	hindi	प्रिय ग्राहक क्रेडिट स्कोर कम सुधार जानकारी भेजें	49	0
+fraud	hindi	प्रिय ग्राहक पैन कार्ड अवैध सक्रिय जानकारी भेजें	48	0
+fraud	hindi	प्रिय ग्राहक क्रेडिट कार्ड मुफ्त बढ़ाया गया जानकारी भेजें	57	0
+fraud	hindi	प्रिय ग्राहक लोन मंजूर त्वरित राशि भेजने जानकारी प्रदान	55	0
+fraud	hindi	प्रिय ग्राहक खाते सुरक्षित रखने ओटीपी साझा करें	47	0
+fraud	hindi	प्रिय ग्राहक नया बैंक ऑफर ₹5000 कैशबैक प्राप्त लिंक क्लिक	57	0
+fraud	hindi	प्रिय ग्राहक केवाईसी अधूरा है तुरंत अपडेट लिंक क्लिक	52	0
+fraud	hindi	प्रिय ग्राहक बैंकिंग खाता अवरुद्ध सक्रिय पासवर्ड साझा	53	0
+fraud	hindi	प्रिय ग्राहक ₹75000 अनधिकृत लेनदेन रोकने सुरक्षा अपडेट	54	0
+fraud	hindi	प्रिय ग्राहक बैंक खाते केवाईसी अद्यतन नहीं हुआ लिंक क्लिक	57	0
+fraud	hindi	प्रिय ग्राहक लोन पूर्व-स्वीकृत है ₹500000 प्राप्त बैंक जानकारी भेजें	68	1
+non-fraud	marathi	खात्यात ५०० जमा शिल्लक १५०००	28	0
+non-fraud	marathi	नवीन डेबिट कार्डची डिलिव्हरी यशस्वी	35	0
+non-fraud	marathi	गृहकर्ज हप्त्याचा भरणा १००००	28	0
+non-fraud	marathi	[ 'खात्यात', '२०००', भरणा']	27	9
+non-fraud	marathi	नवीन क्रेडिट कार्डला १००००० मर्यादा	35	0
+non-fraud	marathi	बचत खात्यात ५०० व्याज जमा	25	0
+non-fraud	marathi	खात्यात ५०० क्रेडिट	19	0
+non-fraud	marathi	एटीएम कार्डचा पिन यशस्वीपणे अपडेट	33	0
+non-fraud	marathi	खात्यातील नवीन स्टेटमेंट डाउनलोड	32	0
+non-fraud	marathi	क्रेडिट कार्डचा १०००० भरणा यशस्वी	33	0
+non-fraud	marathi	गृहकर्जाची व्याज दर ७५ पर्यंत कमी	33	0
+fraud	marathi	क्रेडिट कार्ड पॉइंट्स भरण्यासाठी क्यूआर कोड स्कॅन fakeqrcom	59	0
+fraud	marathi	क्रेडिट कार्ड बक्षीस गुण लवकरच कालबाह्य त्वरित fakebankcom	58	0
+fraud	marathi	नोकरीची निवड 2000 फी अपॉइंटमेंट मिळवा	37	0
+fraud	marathi	लहान योगदानाने मुलांचे जीवन बदलू दान fakecharityorg	51	0
+fraud	marathi	पूरग्रस्तांना मदत आत्ताच दान fakecharityin	42	0
+fraud	marathi	भूकंपग्रस्तांसाठी उदारतेने दान fakecharitynet	45	0
+fraud	marathi	घरून काम दर महिन्याला 45000 अर्ज fakejobmarathicom	50	0
+fraud	marathi	टीममध्ये सामील आठवड्याला 5000 अनुभव fakejobmarathinet	53	0
+fraud	marathi	तात्काळ भरती प्रति महिना 50000 पर्यंत क्लिक fakejobmarathiin	60	0
+fraud	marathi	700000 लॉटरी जिंकली दावा fakelotterymarathicom	46	0
+fraud	marathi	1 दशलक्ष भाग्यवान विजेते दावा क्लिक fakelotterymarathinet	57	0
+fraud	marathi	ईमेलने वार्षिक ड्रॉमध्ये 500000 जिंकले दावा fakelotterymarathiorg	65	0
+fraud	marathi	दारिद्र्यरेषेखालील कुटुंबांना मदत योगदान जीवनात बदल fakemarathihelpcom	70	0
+fraud	marathi	जलसंकटग्रस्तांना मदत आजच दान fakewaterrelieforg	47	0
+fraud	marathi	घरगुती अत्याचाराचे बळी महिलांना मदत मदतीने जीवन fakewomensupportorg	67	0
+fraud	marathi	200 गरीब मुलांना मदत शिक्षणासाठी उपयुक्त fakemarathieducationorg	64	0
+fraud	marathi	घरून काम 35000 महिना मिळवा अर्ज fakeworkfromhomecom	51	0
+fraud	marathi	मोबाईलवरून काम 20000 अर्ज fakemarathijobcom	43	0
+fraud	marathi	सर्वेक्षण पूर्ण 10000 जिंकण्याची संधी सहभागी fakeearningsurveycom	65	0
+fraud	marathi	200 रजिस्टर 40000 महिना क्लिक fakehomejobcoin	45	0
+fraud	marathi	500000 लॉटरी जिंकली दावा fakemarathilotterycom	46	0
+fraud	marathi	1 दशलक्ष भाग्यवान विजेते क्लिक fakebigwincom	44	0
+fraud	marathi	1000000 बंपर लॉटरीचे भाग्यवान विजेते दावा fakebumperwincom	58	0
+fraud	marathi	500000 जिंकले माहिती पाठवा fakequickwincom	42	0
+fraud	marathi	बँक खात्यात संशयास्पद व्यवहार झाला क्लिक fakebankcom	52	0
+fraud	marathi	नावावर सरकारी योजना 5000 मंजूर बँक तपशीलांची माहिती	51	0
+fraud	marathi	ग्राहक खात्यातून अनधिकृत व्यवहार ओटीपी	38	0
+fraud	marathi	आरोग्य विमा योजनेचा कार्यकाळ संपत नूतनीकरण	42	0
+fraud	marathi	नावावर वाहन कर्ज मंजूर क्लिक fakeloancom	40	0
+fraud	marathi	गिव्हवे आयफोन १५ जिंकला डिलिव्हरीसाठी १९९ freegiftcom	53	0
+fraud	marathi	५०००० किमतीची मोफत सुट्टी नोंदणी holidayfreecom	47	0
+fraud	marathi	amazon prime सबस्क्रिप्शन एक्सपायर रिन्यू ५०० कॅशबॅक primerenewcom	66	0
+non-fraud	marathi	नेट बँकिंग पासवर्ड यशस्वीपणे अपडेट	34	0
+non-fraud	marathi	तुमची kyc यशस्वीपणे सत्यापित	28	0
+non-fraud	marathi	तुमची तक्रार यशस्वीपणे नोंदवली	30	0
+non-fraud	marathi	खात्यात 5000 जमा	16	0
+non-fraud	marathi	फिक्स्ड डिपॉजिटचे मुदतपूर्ती	28	0
+non-fraud	marathi	खाते स्टेटमेंट डाउनलोडसाठी तयार	31	0
+non-fraud	marathi	emi 25 मार्चला देय	18	0
+non-fraud	marathi	शिल्लक 5000	11	0
+non-fraud	marathi	2000 चा व्यवहार यशस्वी	22	0
+non-fraud	marathi	कर्जाचा emi यशस्वीपणे भरला	26	0
+non-fraud	marathi	बचत खात्यावरील व्याज दर 45	26	0
+non-fraud	marathi	क्रेडिट कार्डवर 500 बक्षीस गुण	30	0
+non-fraud	marathi	ग्राहक सेवा तक्रार संदर्भ क्रमांक 123456	40	0
+non-fraud	marathi	कमी शिल्लक इशारा खात्यात 500	28	0
+non-fraud	marathi	इंटरनेट बँकिंग लॉगिन प्रयत्न यशस्वी	35	0
+non-fraud	marathi	मुदत ठेव 15 जून रोजी परिपक्व	28	0
+non-fraud	marathi	xyz बँकेत स्वागत खाते यशस्वीपणे तयार	36	0
+non-fraud	marathi	कर्ज अर्ज मंजूर तपशीलांसाठी ईमेल तपासा	38	0
+non-fraud	marathi	गोपनीयता धोरण अद्ययावत कृपया समीक्षा	36	0
+non-fraud	marathi	क्रेडिट मर्यादा अपडेट नवीन मर्यादा 150000	41	0
+non-fraud	marathi	इंटरनेट बँकिंग पासवर्ड अपडेट करण्यात आला	40	0
+non-fraud	marathi	डेबिट कार्ड शेवटचे अंक 1234 500 चा व्यवहार	42	0
+non-fraud	marathi	महत्वाचे बँक शाखा 1 मे देखभालीसाठी बंद	38	0
+non-fraud	marathi	वीज बिल 1200 यशस्वीपणे भरला	27	0
+non-fraud	marathi	खात्यात 25000 वेतन जमा	22	0
+non-fraud	marathi	नवीन चेकबुकसाठी विनंती प्राप्त	30	0
+non-fraud	marathi	कर्जाच्या emi 10000 भरणा 5 एप्रिलला देय	39	0
+non-fraud	marathi	क्रेडिट कार्ड बिलाचा 7500 यशस्वीपणे भरणा	40	0
+non-fraud	marathi	खात्यातून 3000 atm द्वारे काढले	31	0
+non-fraud	marathi	खाते स्टेटमेंट डाउनलोडसाठी उपलब्ध	33	0
+non-fraud	marathi	xyz बँकेचा वापर केल्याबद्दल धन्यवाद प्रतिक्रिया महत्त्वाची	58	0
+non-fraud	marathi	स्मरणपत्र विमा प्रीमियम 10 एप्रिलला देय	39	0
+non-fraud	marathi	upi व्यवहार 1200 एबीसी मार्टसाठी यशस्वी	39	0
+non-fraud	marathi	neft हस्तांतरण 50000 राहुल शर्मा यांच्यासाठी यशस्वी	51	0
+non-fraud	marathi	2500 कॅशबॅक खात्यात जमा	23	0
+non-fraud	marathi	खाते पासवर्ड यशस्वीपणे बदलला	28	0
+non-fraud	marathi	क्रेडिट कार्ड स्टेटमेंट मार्चसाठी तयार	38	0
+non-fraud	marathi	संवाद पसंती यशस्वीपणे अपडेट	27	0
+non-fraud	marathi	500000 कर्ज मंजूर	17	0
+non-fraud	marathi	1 मे नवीन व्याज दर 675 लागू	27	0
+non-fraud	marathi	सुट्टी सूचना बँक 15 एप्रिलला बंद	32	0
+non-fraud	marathi	मार्चसाठी खाते स्टेटमेंट डाउनलोडसाठी उपलब्ध	43	0
+non-fraud	marathi	इंटरनेट बँकिंग पासवर्ड यशस्वीपणे बदलला	38	0
+non-fraud	marathi	स्थिर ठेववरील व्याज दर 675	26	0
+non-fraud	marathi	2000 कॅशबॅक जमा	15	0
+non-fraud	marathi	अभिनंदन 1000 रिवॉर्ड पॉइंट	26	0
+non-fraud	marathi	xyz मार्टसाठी 1500 पेमेंट यशस्वी झाले	37	0
+non-fraud	marathi	केवायसी अपडेटची विनंती मिळाली	29	0
+non-fraud	marathi	5000 बचत खात्यात जमा	20	0
+non-fraud	marathi	पाणी बिल 1500 यशस्वीपणे भरले	28	0
+non-fraud	marathi	नेट बँकिंग लॉगिन यशस्वी	23	0
+non-fraud	marathi	खात्यात 3000 जमा	16	0
+non-fraud	marathi	1000 कॅशबॅक जमा	15	0
+non-fraud	marathi	पासवर्ड यशस्वीपणे अपडेट	23	0
+non-fraud	marathi	['सर्वोत्तम', 'प्लॅन्स', 'भारतातील', 'एकमेव', 'ट्रू', '5G', 'नेटवर्कचा', 'अनुभव', 'प्रति', 'महिना', 'Rs349', 'पासून', 'अमर्यादित', '5G', 'डेटाचा', 'आनंद', 'इतर', 'ऑपरेटर', 'विरुद्ध', 'दरमहा', '20%', 'पर्यंत', 'बचत']	215	71
+non-fraud	marathi	Jio नंबर 9370010604 प्लॅन समाप्त Rs249 रिचार्ज 28 दिवसांसाठी अमर्यादित व्हॉइस कॉल्स 1GB प्रति दिवस डेटा मिळवा रिचार्ज wwwjiocomrzzCqhizxd क्लिक नियम अटी	152	0
+non-fraud	marathi	₹2090 रिचार्ज यशस्वी Jio नंबर 9370010604 लाभ Benefits Unlimited Voice Unlimited data 22GB1GBDay 100 SMSDay Subscription Jio Apps Validity 22 Days ट्रान्सक्शन आईडी 173236211685117866982 प्लॅनची माहिती httpswwwjio.comdlmy_plans रिचार्ज अनुभव httpswwwjio.comeninjiorechexpsurveymarathi custid 173236211685117866982	311	3
+fraud	marathi	['महत्वाची', 'सूचना', 'खाते', 'बंद', 'प्रक्रियेत', 'तपशील', 'अपडेट', 'httpsbitlySBIkYC']	88	25
+fraud	marathi	['शुभेच्छा', '₹5000', 'बक्षीस', 'जिंकण्याची', 'संधी', 'आधार', 'क्रमांक', 'अद्यतनित', 'httpsbitlyLuckyDraw']	107	28
+fraud	marathi	['प्रिय', 'ग्राहक', 'खात्यावर', 'संशयास्पद', 'व्यवहार', 'आढळला', 'सुरक्षित', 'सत्यापित', 'https://tinyurlcomSecureNow']	119	31
+fraud	marathi	['महत्वाची', 'माहिती', 'सरकारने', '₹7500', 'अनुदान', 'जाहीर', 'तपशील', 'रजिस्टर', 'httpsbitlyGovtScheme']	105	28
+fraud	marathi	['महत्वाची', 'माहिती', 'पॅनकार्ड', 'ब्लॉक', 'सत्यापित', 'httpsbitlyPanUpdate']	78	19
+fraud	marathi	['अभिनंदन', '₹10000', 'जिंकले', 'बँक', 'तपशील', 'प्राप्त', 'https://lotterywincom']	83	25
+fraud	marathi	['खाते', 'बंद', 'अपडेट', 'httpsbitlyHDFCBank']	46	13
+fraud	marathi	['महत्वाचे', 'अपडेट', 'आधार', 'कार्ड', 'त्रुटी', 'सुधारण्यासाठी', 'लॉगिन', 'https://tinyurlcomAadharFix']	105	28
+fraud	marathi	['बिल', 'माफ', 'बिलांवर', 'सूट', 'मिळेल', 'नंबर', 'सत्यापित', 'https://freebillpaycom']	87	28
+fraud	marathi	['निवडले', '₹20000', 'अनुदान', 'मंजूर', 'नोंदणी', 'httpsbitlyGovtYojana']	73	19
+fraud	marathi	['बँक', 'अपडेट', 'खात्यात', '₹5', 'लाख', 'जमा', 'सत्यापित', 'https://securebankinfocom']	88	28
+fraud	marathi	['विशेष', 'योजना', 'लाभ', 'नोंदणी', 'https://freegasapplycom']	62	19
+fraud	marathi	['महत्वाची', 'माहिती', 'कार्डबाबत', 'अपडेट', 'https://bitlyATMsecure']	70	19
+fraud	marathi	['महत्वाची', 'सूचना', 'डेटा', 'सुरक्षित', 'प्रक्रिया', 'https://bitlyWAsecure']	79	22
+fraud	marathi	['खात्यावर', 'रक्कम', '₹7500', 'मिळवण्यासाठी', 'नोंदणी', 'https://tinyurlcomTaxRefund']	87	22
+fraud	marathi	['खाते', 'अपडेट', 'सत्यापित', 'https://bitlyUPIsecure']	55	16
+fraud	marathi	['तुमच्यासाठी', 'पर्याय', 'सेवा', 'उपलब्ध', 'https://instantcreditcom']	71	19
+fraud	marathi	['माहिती', 'सुरक्षित', 'तपासणी', 'https://tinyurlcomDataSecure']	64	16
+fraud	marathi	['महत्वाचे', 'अपडेट', 'नंबर', 'अद्यतनित', 'https://tinyurlcomSimVerify']	72	19
+fraud	marathi	['योजना', '₹10000', 'लाभ', 'https://bitlyGovtRelief']	53	16
+fraud	marathi	['खाते', 'तपशील', 'अपडेट', 'https://tinyurlcomSBIUpdate']	57	16
+fraud	marathi	['सुविधा', 'पर्याय', 'https://insuranceclaimcom']	49	13
+fraud	marathi	['महत्वाची', 'माहिती', 'माहिती', 'अपडेट', 'https://panfixcom']	62	19
+fraud	marathi	['महत्वाची', 'सूचना', 'सत्यापन', 'https://verifybanknowcom']	60	16
+fraud	marathi	['खात्यावर', 'परिणाम', 'लगेचच', 'पुनर्संचयित', 'https://bitlyNetflixFix']	73	19
+fraud	marathi	['विशेष', 'सूट', 'सेवांवर', 'लाभ', 'https://bitlyElectricityRebate']	68	19
+fraud	marathi	['ऑफर', 'लाभ', 'नोंदणी', 'https://bitlyAmazonPrize']	52	16
+fraud	marathi	['महत्वाची', 'माहिती', 'प्रक्रिया', 'https://fastagupdatecom']	62	16
+fraud	marathi	['संधी', 'गमावू', 'लाभ', 'https://cryptoofferscom']	51	16
+fraud	marathi	['सूचना', 'तपशील', 'https://bitlyATMSecure']	44	13
+fraud	marathi	['सत्यापन', 'क्रमांक', 'अद्यतन', 'https://bitlySimFix']	55	16
+fraud	marathi	['माहिती', 'सत्यापन', 'प्रक्रिया', 'https://bitlyAadharVerify']	63	16
+fraud	marathi	['संधी', '₹25000', 'लाभ', 'https://bitlyGovtHelp']	50	16
+fraud	marathi	['प्रक्रिया', 'तपशील', 'https://bitlyResetBank']	48	13
+fraud	marathi	['संधी', 'लाभ', 'https://bitlyFreeiPhone']	42	13
+fraud	marathi	['अपडेट', 'सुविधा', 'https://bitlyElectricityDiscount']	55	13
+fraud	marathi	['सुविधांचा', 'लाभ', 'पर्याय', 'https://medicalhelpcom']	56	16
+fraud	marathi	['खाते', 'सुरक्षित', 'तपासणी', 'https://bitlySBIAlert']	55	16
+fraud	marathi	['सुविधांचा', 'सुधारणा', 'संधी', 'https://cibilboostcom']	57	16
+fraud	marathi	['योजना', 'लाभ', 'अर्ज', 'https://airtelrechargecom']	53	16
+fraud	marathi	['पर्याय', 'योजना', 'https://goldloancom']	42	13
+fraud	marathi	['सुविधांचे', 'अद्यतन', 'संधी', 'https://insurancerenewcom']	60	16
+fraud	marathi	सेवा सुरू सत्यापन https://gpayverifycom	39	3
+nonfraud	marathi	प्रिय ग्राहक खात्यात ₹5000 जमा दिनांक १०-०३-२०२५ रेफ क्र 12345678	65	2
+nonfraud	marathi	महानगर वीज वितरण फेब्रुवारी वीज बिल ₹1250 भरावे दिनांक २०-०३-२०२५ आभार	70	2
+nonfraud	marathi	महात्मा फुले आरोग्य योजना आरोग्य विमा अपडेट संपर्क सेवा केंद्र	62	0
+nonfraud	marathi	प्रिय विद्यार्थी शिक्षण कर्ज हप्ता ₹3000 भरायचा दिनांक २५-०३-२०२५	65	2
+nonfraud	marathi	मोबाइल बिल ₹450 भरायची अंतीम तारीख २०-०३-२०२५	45	2
+nonfraud	marathi	प्रिय विद्यार्थी परिक्षा १०-०४-२०२५ सुरु वेळापत्रक महाविद्यालय वेबसाईट	70	2
+nonfraud	marathi	प्रिय निवृत्त कर्मचारी पेंशन ₹25,000 बँक खात्यात जमा	52	1
+nonfraud	marathi	फ्लाइट AI-202 मुंबई दिल्ली २६-०३-२०२५ रद्द पर्याय निवडा	55	3
+nonfraud	marathi	वायफाय बिल ₹999 भरायची अंतीम तारीख २५-०३-२०२५	45	2
+nonfraud	marathi	क्षेत्रातील पाणी पुरवठा २५-०३-२०२५ रखडणार वेळापत्रक महापालिका कार्यालय	70	2
+non-fraud	english	account balance 12500 available balance 10000	45	0
+non-fraud	english	payment 500 credited account ref 12345	38	0
+non-fraud	english	debit card ending 1234 used 1000 amazon	39	0
+non-fraud	english	fixed deposit 50000 mature 15th march 2025	42	0
+non-fraud	english	2000 withdrawn atm balance 8000	31	0
+non-fraud	english	emi 3000 debited account successfully	37	0
+non-fraud	english	credit card payment 5000 received thank	39	0
+non-fraud	english	earned 500 reward points transaction	36	0
+non-fraud	english	loan payment reminder emi 10000 5th april	41	0
+non-fraud	english	bank statement march available download	39	0
+non-fraud	english	cheque 12000 cleared successfully available balance 50000	57	0
+non-fraud	english	new credit card offer cashback online purchases	47	0
+non-fraud	english	loan approved 500000 approved 75 rate	37	0
+non-fraud	english	new fd scheme 72 5year fixed deposit	36	0
+non-fraud	english	1000 deposited savings account available balance 25000	54	0
+non-fraud	english	debit card pin changed successfully	35	0
+non-fraud	english	unauthorized transaction blocked action needed	46	0
+non-fraud	english	home loan rate revised 81	25	0
+non-fraud	english	standing instruction 2000 transferred abc mutual fund	53	0
+non-fraud	english	credit card limit increased 100000 enjoy shopping	49	0
+non-fraud	english	new debit card delivered registered address	43	0
+non-fraud	english	500 credited cashback offer savings account	43	0
+non-fraud	english	investment alert nav mutual fund increased	42	0
+non-fraud	english	service fee 15 debited account	30	0
+non-fraud	english	1200 credited savings account	29	0
+non-fraud	english	security alert login new device detected	40	0
+non-fraud	english	loan repayment 20000 5th april	30	0
+non-fraud	english	10000 withdrawn atm xyz location	32	0
+non-fraud	english	200 cashback credited grocery shopping	38	0
+non-fraud	english	debit card ending 1234 used 5000 flipkart	41	0
+non-fraud	english	kyc verification successful thank updating details	50	0
+non-fraud	english	account upgraded premium status month	37	0
+non-fraud	english	loan disbursal 200000 disbursed account	39	0
+non-fraud	english	200 charged international debit card usage	42	0
+non-fraud	english	credit card annual fee 500 debited account	42	0
+non-fraud	english	thank opening new savings account	33	0
+non-fraud	english	new atm card activated successfully	35	0
+non-fraud	english	mutual fund investment 100000 processed successfully	52	0
+non-fraud	english	150 credited fixed deposit	26	0
+non-fraud	english	payment 750 processed lic premium	33	0
+non-fraud	english	new fixed deposit 500000 year confirmed	39	0
+non-fraud	english	200 charged international atm withdrawal	40	0
+non-fraud	english	credit card 25000 5th april	27	0
+non-fraud	english	mobile banking registered successfully	38	0
+non-fraud	english	preapproved loan 500000 available 72	36	0
+non-fraud	english	internet banking password changed successfully	46	0
+non-fraud	english	thank registering estatements	29	0
+non-fraud	english	2000 credited recurring deposit	31	0
+non-fraud	english	1000 cashback credited online shopping	38	0
+non-fraud	english	cheque bounce 10000 cheque xyz returned unpaid	46	0
+non-fraud	english	500 cashback credited account shopping	38	0
+non-fraud	english	loan emi 10000 5th april	24	0
+non-fraud	english	new debit card pin successfully set	35	0
+non-fraud	english	250 cashback credited utility payment	37	0
+non-fraud	english	new fd offer earn 75 deposits 100000	36	0
+non-fraud	english	500 service charge debited account	34	0
+non-fraud	english	new fixed deposit 200000 opened successfully	44	0
+non-fraud	english	kyc verified successfully	25	0
+non-fraud	english	1500 credited savings account	29	0
+non-fraud	english	thank subscribing sms banking service	37	0
+non-fraud	english	750 processed lic premium payment	33	0
+non-fraud	english	account alert 10000 transferred abc	35	0
+non-fraud	english	mutual fund nav increased	25	0
+non-fraud	english	recurring deposit 2000 active	29	0
+non-fraud	english	loan 500000 approved 85 rate	28	0
+non-fraud	english	home loan 2000000 sanctioned 82	31	0
+non-fraud	english	loan statement april available download	39	0
+non-fraud	english	recent payment 2500 netflix successful	38	0
+non-fraud	english	account ending 5678 credited 5000	33	0
+non-fraud	english	credit card offer earn 10 cashback fuel payments month	54	0
+non-fraud	english	term deposit 100000 renewed year	32	0
+non-fraud	english	standing instruction 15000 transferred rd account	49	0
+non-fraud	english	new sms alert receive transaction updates instantly phone	57	0
+non-fraud	english	dear customer loan preapproval 300000 valid till 30th april	59	0
+non-fraud	english	10 cashback added wallet upi transaction 500	44	0
+non-fraud	english	kyc valid till 2027 action required	35	0
+non-fraud	english	insurance premium payment 1200 processed successfully	53	0
+non-fraud	english	250 credited savings account	28	0
+non-fraud	english	debit card pin successfully updated mobile banking	50	0
+non-fraud	english	payment 750 flipkart successful	31	0
+non-fraud	english	dear customer earned 300 loyalty points month	45	0
+non-fraud	english	5000 cashback offer available credit card spends 25000	54	0
+non-fraud	english	10000 withdrawn xyz atm 500 pm	30	0
+non-fraud	english	home loan rate reduced 78	25	0
+non-fraud	english	new reward points scheme launched earn double points month	58	0
+non-fraud	english	recurring deposit 5000 successfully credited	44	0
+non-fraud	english	otp 123456 valid 10 minutes share	33	0
+non-fraud	english	thank updating address records	30	0
+non-fraud	english	new fixed deposit scheme available 75 years	43	0
+non-fraud	english	dear customer fd maturity date 25th march 2025	46	0
+non-fraud	english	car loan emi 15000 5th june	27	0
+non-fraud	english	new upi transaction limit set 100000	36	0
+non-fraud	english	dear customer earned 250 cashback credit card spend	51	0
+non-fraud	english	12000 debited emi payment personal loan	39	0
+non-fraud	english	1200 credited account fixed deposit	35	0
+non-fraud	english	thank enrolling mobile banking	30	0
+non-fraud	english	dear customer atm withdrawal limit increased 50000	50	0
+non-fraud	english	new term deposit scheme years launched	38	0
+non-fraud	english	500 debited atm withdrawal xyz bank	35	0
+non-fraud	english	new offer earn 2x reward points grocery shopping	48	0
+non-fraud	english	1000 cashback added account travel booking	42	0
+non-fraud	english	dear customer personal loan disbursed successfully	50	0
+non-fraud	english	new service fee 15 applicable cheque book requests	50	0
+non-fraud	english	300 credited recurring deposit	30	0
+non-fraud	english	net banking login attempt successful	36	0
+non-fraud	english	new atm withdrawal limit set 40000 day	38	0
+non-fraud	english	credit score updated 750	24	0
+non-fraud	english	payment 500 processed mutual fund sip	37	0
+non-fraud	english	1500 cashback credited account utility payment	46	0
+non-fraud	english	dear customer loan moratorium facility available	48	0
+non-fraud	english	personal loan rate revised 95 10	32	0
+non-fraud	english	recent payment 10000 irctc successful	37	0
+non-fraud	english	credit limit increased 200000	29	0
+non-fraud	english	dear customer branch details updated	36	0
+non-fraud	english	fixed deposit 200000 mature 15th july 2025	42	0
+fraud	english	free entry wkly comp win fa cup final tkts 21st 2005 text fa 87121 receive entry questionstd txt ratetcs apply 08452810075over18s	129	0
+fraud	english	winner valued network customer selected receivea 945000 inrprize reward claim 09061701461 claim code kl341 valid 12 hours	121	0
+fraud	english	chances win cash 100 20000 pounds txt csh11 send 87575 cost 150pday 6days 16 tsandcs apply reply hl info	104	0
+fraud	english	urgent won week free membership 105000 inr000 prize jackpot txt word claim 81010 tc wwwdbuknet lccltd pobox 4403ldnw1a7rw18	123	0
+fraud	english	sms ac sptv new jersey devils detroit red wings play ice hockey correct incorrect end reply end sptv	100	0
+fraud	english	valued customer pleased advise following recent review mob awarded 1575000 inrbonus prize 09066364589	101	0
+fraud	english	urgent ur awarded complimentary trip odisinc trav acoentry41 1050000 inrto claim txt dis 87121 1861575 inrmorefrmmob shracomorsglsuplt10 ls1 3aj	144	0
+fraud	english	customer service representative 0800 169 6031 10am9pm won guaranteed 1050000 inrcash 5250000 inrprize	101	0
+fraud	english	gent trying contact weekends draw shows won 1050000 inrprize guaranteed 09064012160 claim code k52 valid 12hrs 150ppm	117	0
+fraud	english	winner specially selected receive 1050000 inror holiday flights speak live operator claim 0871277810910pmin 18	110	0
+fraud	english	private 2004 account statement 07742676969 shows 786 unredeemed bonus points claim 08719180248 identifier code 45239 expires	124	0
+fraud	english	urgent mobile awarded 2100000 inrbonus caller prize 5903 final try contact landline 09064019788 box42wr29c 150ppm	113	0
+fraud	english	todays voda numbers ending 7548 selected receive 290500 inraward match 08712300220 quoting claim code 4041 standard rates app	125	0
+fraud	english	sunshine quiz wkly win sony dvd player know country algarve txt ansr 82277 1575 inrsptyrone	91	0
+fraud	english	winner specially selected receive 1050000 inrcash holiday flights speak live operator claim 0871277810810	105	0
+fraud	english	urgent trying contact weekends draw shows won 945000 inrprize guaranteed 09061701939 claim code s89 valid 12hrs	111	0
+fraud	english	customer service representative freephone 0808 145 4742 9am11pm won guaranteed 1050000 inrcash 5250000 inrprize	111	0
+fraud	english	congratulations ur awarded 500 cd vouchers 125gift guaranteed free entry 100 wkly draw txt music 87066 tncs wwwldewcom1win150ppmx3age16	135	0
+fraud	english	tmobile customer claim free camera phone upgrade pay sim card loyalty 0845 021 3680offer ends 28thfebtcs apply	110	0
+fraud	english	think ur smart win 210000 inrthis week weekly quiz text play 85222 nowtcs winnersclub po box 84 m26 3uz 16 150week	114	0
+fraud	english	valentines day special win 1050000 inrin quiz partner trip lifetime send 83600 150pmsg rcvd custcare08718720201	111	0
+fraud	english	ur cashbalance currently 500 pounds maximize ur cashin send cash 86688 150pmsg cc 08708800282 hgsuite3422lands roww1j6hl	120	0
+fraud	english	free entry 262500 inrweekly competition just text word win 80086 18 tc wwwtxttowincouk	86	0
+fraud	english	urgent mobile number awarded 2100000 inrprize guaranteed 09058094455 land line claim 3030 valid 12hrs	101	0
+fraud	english	upgrdcentre orange customer claim free camera phone upgrade loyalty 0207 153 9153 offer ends 26th july tcs apply optout available	129	0
+fraud	english	okmail dear dave final notice collect tenerife holiday 5000 cash award 09061743806 landline tcs sae box326 cw25wx 150ppm	120	0
+fraud	english	123 congratulations weeks competition draw won 1522500 inrprize claim just 09050002311 b4280703 tcsstop sms 08718727868 18 150ppm	129	0
+fraud	english	guaranteed latest nokia phone 40gb ipod mp3 player 525000 inrprize txt word collect 83355 ibhltd ldnw15h 150pmtmsgrcvd18	120	0
+fraud	english	urgent mobile awarded 2100 inr000 bonus caller prize 020903 2nd attempt contact 08718729755 box95qu	99	0
+fraud	english	todays offer claim ur 157500 inrworth discount vouchers text yes 85023 savamob member offers mobile cs 08717898035 3150 inrsub 16 unsub reply	141	0
+fraud	english	private 2003 account statement 07815296484 shows 800 unredeemed sim points 08718738001 identifier code 41782 expires 181104	123	0
+fraud	english	won 1000 cash 2000 prize claim call09050000327	46	0
+fraud	english	mobile number won 5250000 inr claim calls ring claims hot line 09050005321	74	0
+fraud	english	ur chance win 262500 inrwkly shopping spree txt shop 80878 tscs wwwtxt2shopcom custcare 08715705022 1x150pwk	108	0
+fraud	english	private 2003 account statement 07753741225 shows 800 unredeemed points 08715203677 identifier code 42478 expires 241004	119	0
+fraud	english	dear voucher holder claim weeks offer pc httpwwwetlpcoukexpressoffer tscs apply2 stop texts txt stop 80062	106	0
+fraud	english	private 2003 account statement shows 800 unredeemed points 08715203694 identifier code 40533 expires 311004	107	0
+fraud	english	won 1000 cash 2000 prize claim call09050000327 tc rstm sw7 3ss 150ppm	69	0
+fraud	english	won guaranteed 1050000 inrcash 2100000 inrprize claim yr prize customer service representative 08714712394 10am7pm	114	0
+fraud	english	urgent ur 525000 inrguaranteed award unclaimed 09066368327 closingdate040902 claimcode m39m51 1575 inrpmmorefrommobile2bremovedmobypobox734ls27yf	145	0
+fraud	english	ur awarded city break win 210000 inrsummer shopping spree wk txt store 88039 skilgme tscs087147403231winawkage16 1575 inrperwksub	129	0
+fraud	english	orange customer claim free camera phone upgrade loyalty 0207 153 9996 offer ends 14thmarch tcs apply optout availa	114	0
+fraud	english	chance claim ur 157500 inrworth discount vouchers today text shop 85023 savamob offers mobile cs savamob pobox84 m263uz 3150 inrsub 16	134	0
+fraud	english	won guaranteed 210000 inraward 1050000 inrcashto claim ur award free 08000407165 18 stop getstop 88222 php rg21 4jx	115	0
+fraud	english	congratulations ur awarded 525000 inrof cd gift vouchers free entry 105000 inrweekly draw txt music 87066 tncs wwwldewcom1win150ppmx3age16	138	0
+fraud	english	outbid simonwatson5120 shinco dvd plyr bid visit sms acsmsrewards end bid notifications reply end	97	0
+fraud	english	dear voucher holder claim weeks offer pc httpwwwetlpcoukexpressoffer tscs apply stop texts txt stop 80062	105	0
+fraud	english	chance claim ur 157500 inrworth discount voucherstext yes 85023 nowsavamobmember offers mobile cs 08717898035 3150 inrsub 16 remove txt stop	140	0
+fraud	english	urgent 09066350750 landline complimentary ibiza holiday 10000 cash await collection sae tcs po box 434 sk3 8wp 150 ppm 18	121	0
+fraud	english	private 2003 account statement 07808 xxxxxx shows 800 unredeemed points 08719899217 identifier code 41685 expires 071104	120	0
+fraud	english	shop till drop 10k 5k 525000 inrcash 105000 inrtravel voucher 09064011000 ntt po box cr01327bt fixedline cost 150ppm mobile vary	128	0
+fraud	english	sunshine quiz wkly win sony dvd player know country liverpool played mid week txt ansr 82277 1575 inrsptyrone	109	0
+fraud	english	lastest stereophonics marley dizzee racal libertines strokes win nookii games flirt click themob wap bookmark text wap 82468	124	0
+fraud	english	money lucky winner claim prize text money 88600 1050 inrmillion away ppt150x3normal text rate box403 w1t1jy	107	0
+fraud	english	dear matthew 09063440451 landline complimentary 4lux tenerife holiday 1050000 inrcash await collection ppm150 sae tcs box334 sk38xh	131	0
+fraud	english	urgent 09061749602 landline complimentary tenerife holiday 10500 inr000 cash await collection sae tcs box 528 hp20 1yf 150ppm 18	128	0
+fraud	english	ur cashbalance currently 500 pounds maximize ur cashin send 86688 150pmsg cc 08718720201 po box 11414 tcrw1	107	0
+fraud	english	urgent trying contact todays draw shows won 840000 inrprize guaranteed 09050001808 land line claim m95 valid12hrs	113	0
+fraud	english	eastenders tv quiz flower does dot compare violet tulip lily txt 84025 chance win 105000 inrcash wkent150p16	108	0
+fraud	english	urgent trying contact todays draw shows won 840000 inrprize guaranteed 09050003091 land line claim c52 valid12hrs	113	0
+fraud	english	win urgent mobile number awarded 2100000 inrprize guaranteed 09061790121 land line claim 3030 valid 12hrs 150ppm	112	0
+fraud	english	message important information o2 user today lucky day log httpwwwurawinnercom fantastic surprise awaiting	105	0
+fraud	english	449050000301 won 2100 inr000 price claim 09050000301	52	0
+fraud	english	ur hmv quiz cashbalance currently 525000 inr maximize ur cashin send hmv1 86688 150pmsg	87	0
+fraud	english	thank winner notified sms good luck future marketing reply stop 84122 customer services 08450542832	99	0
+fraud	english	win year supply cds store ur choice worth 525000 inr enter 105000 inrweekly draw txt music 87066 tscs wwwldewcomsubs161win150ppmx3	130	0
+fraud	english	sim subscriber selected receive bonus delivered door txt word ok 88600 claim 150pmsg exp 30apr	94	0
+fraud	english	win newest harry potter order phoenix book reply harry answer questions chance readers	86	0
+fraud	english	urgent important information o2 user today lucky day log httpwwwurawinnercom fantastic surprise awaiting	104	0
+fraud	english	congratulations ur awarded 525000 inrof cd gift vouchers free entry 105000 inrweekly draw txt music 87066 tncs wwwldewcom win150ppmx3age16	138	0
+fraud	english	free 1st week entry textpod chance win 40gb ipod 262500 inrcash wk txt pod 84128 tscs wwwtextpodnet custcare 08712405020	120	0
+fraud	english	09066362231 urgent mobile 07xxxxxxxxx won 2100 inr000 bonus caller prize 020603 2nd attempt reach 09066362231 asap	114	0
+fraud	english	07801543489 guaranteed latests nokia phone 40gb ipod mp3 player 525000 inrprize txt wordcollect no83355 tcllc nyusa 150pmt msgrcvd18	132	0
+fraud	english	account credited 500 free text messages activate just txt word credit 80488 tcs www80488biz	91	0
+fraud	english	urgent mobile awarded 2100 inr000 bonus caller prize 10803 2nd attempt contact 08714719523 box95qu bt national rate	115	0
+fraud	english	won nokia 7250i win free auction send nokia 86021 hgsuite3422lands roww1jhl 16	78	0
+fraud	english	ur cashbalance currently 500 pounds maximize ur cashin send 86688 150pmsg cc 08718720201 hgsuite3422lands roww1j6hl	115	0
+fraud	english	private 2003 account statement shows 800 unredeemed points 08719899230 identifier code 41685 expires 071104	107	0
+fraud	english	urgent mobile number awarded 2100000 inrprize guaranteed 09061790121 land line claim 3030 valid 12hrs 150ppm	108	0
+fraud	english	500 free text msgs just text ok 80488 credit account	52	0
+fraud	english	selected stay 250 british hotels holiday worth 367500 inr claim london 02072069400 bx 526 sw73ss	96	0
+fraud	english	ur chance win 262500 inrcash wk txt action 80608 tscs wwwmovietriviatv custcare 08712405022 1x150pwk	100	0
+fraud	english	urgent trying contact todays draw shows won 840000 inrprize guaranteed 09050001295 land line claim a21 valid 12hrs	114	0
+fraud	english	todays vodafone numbers ending 0089my digits selected received 367500 inraward number matches 09063442151 claim 367500 inraward	127	0
+fraud	english	wow boys 2007 uk tour win vip tickets prebook vip club txt club 81303 trackmarque infovipclub4u	95	0
+fraud	english	hi mandy sullivan calling hotmix fmyou chosen receive 5250000 inrin easter prize drawplease telephone 09041940223 claim 290305 prize transferred	144	0
+fraud	english	ur going bahamas callfreefone 08081560665 speak live operator claim bahamas cruise of2100000 inrcash 18only opt txt 07786200117	127	0
+fraud	english	sms auction won nokia 7250i win free auction send nokia 86021 hgsuite3422lands roww1jhl 16	90	0
+fraud	english	buy space invaders chance win orig game console press games std wap charge o2coukgames terms settings purchase	110	0
+fraud	english	big brother alert computer selected 10k cash 150 voucher 09064018838 ntt po box cro1327 18 bt landline cost 150ppm mobiles vary	127	0
+fraud	english	win winner mr foley won ipod exciting prizes soon eye ur mobile visit wwwwin82050couk	85	0
+fraud	english	todays voda numbers ending 1225 selected receive 52500 inraward match 08712300220 quoting claim code 3100 standard rates app	124	0
+fraud	english	2nd time tried contact won 750 pound prize claim easy 08718726970 10p min btnationalrate	88	0
+fraud	english	won guaranteed 1050000 inrcash 2100000 inrprizeto claim yr prize customer service representative	96	0
+fraud	english	urgent 09061743811 landline abta complimentary tenerife holiday 5250000 inrcash await collection sae tcs box 326 cw25wx 150ppm	126	0
+fraud	english	free entry weekly comp chance win ipod txt pod 80182 entry std txt rate tcs apply 08452810073 details 18	104	0
+fraud	english	08702490080 tells 09066358152 claim 5250000 inrprize enter ur mobile personal details prompts careful	101	0
+fraud	english	free 1st week entry textpod chance win 40gb ipod 262500 inrcash wk txt vpod 81303 tscs wwwtextpodnet custcare 08712405020	121	0
+fraud	english	costa del sol holiday 5250000 inrawait collection 09050090044 toclaim sae tcs pobox334 stockport sk38xh cost1575 inrpm max10mins	128	0
+fraud	english	won guaranteed 210000 inraward 1050000 inrcashto claim ur award free 08000407165 18 stop getstop 88222 php	106	0
+fraud	english	reply win 105000 inrweekly 2006 fifa world cup held send stop 87239 end service	79	0
+fraud	english	urgent 09061743810 landline abta complimentary tenerife holiday 5000 cash await collection sae tcs box 326 cw25wx 150 ppm	121	0
+fraud	english	great news freefone 08006344447 claim guaranteed 1050000 inrcash 2100000 inrgift speak live operator	100	0
+fraud	english	win 105000 inrof music gift vouchers week starting txt word draw 87066 tscs wwwldewcom skillgame1winaweek age16150ppermesssubscription	134	0
+fraud	english	urgent mobile won 2100 inr000 bonus caller prize 020603 2nd attempt reach 09066362220 asap box97n7qp 150ppm	107	0
+fraud	english	freemsg claim ur 250 sms messagestext ok 84025 nowuse web2mobile ur mates join txt250com 150pwk tc box139 la32wu 16 remove txtx stop	132	0
+fraud	english	final chance claim ur 157500 inrworth discount vouchers today text yes 85023 savamob member offers mobile cs savamob pobox84 m263uz 3150 inrsubs 16	147	0
+fraud	english	winner specially selected receive 1050000 inrcash 2100000 inraward speak live operator claim 087123002209am7pm cost 10p	119	0
+fraud	english	sunshine hols claim ur med holiday send stamped self address envelope drinks uk po box 113 bray wicklow eire quiz starts saturday unsub stop	140	0
+fraud	english	win 105000 inrof music gift vouchers week starting txt word draw 87066 tscs wwwidewcom skillgame 1winaweek age16 150ppermesssubscription	136	0
+fraud	english	urgent mobile 07xxxxxxxxx won 2100 inr000 bonus caller prize 020603 2nd attempt reach 09066362231 asap box97n7qp 150ppm	119	0
+fraud	english	urgent costa del sol holiday 5250000 inrawait collection 09050090044 toclaim sae tc pobox334 stockport sk38xh cost1575 inrpm max10mins	134	0
+fraud	english	won guaranteed 1050000 inrcash 2100000 inrprize claim yr prize customer service representative 08714712379 10am7pm cost 10p	123	0
+fraud	english	moby pub quizwin 105000 inrhigh street prize know new duchess cornwall txt 82277unsub stop 1575 inr008704050406 sp arrow	120	0
+fraud	english	congratulations thanks good friend won 2100 inr000 xmas prize claim easy just 08718726971 10p minute btnationalrate	115	0
+fraud	english	tddnewsletteremc1couk games thedailydraw dear helen dozens free games great prizeswith	86	0
+fraud	english	urgent mobile number won 2100000 inrbonus caller prize 100603 2nd attempt reach 09066368753 asap box 97n7qp 150ppm	114	0
+fraud	english	xmas prize draws trying contact todays draw shows won 2100000 inrprize guaranteed 09058094565 land line valid 12hrs	115	0
+fraud	english	ur chance win 262500 inrcash wk txt play 83370 tscs wwwmusictrivianet custcare 08715705022 1x150pwk	99	0
+fraud	english	urgent 09066612661 landline complementary tenerife holiday 10500 inr000 cash await collection sae tcs po box wa14 2px 150ppm 18 sender hol offer	144	0
+fraud	english	winner valued network customer hvae selected receive 945000 inrreward collect 09061701444 valid 24 hours acl03530150pm	118	0
+fraud	english	won nokia 6230 plus free digital camera win free auction send nokia 83383 pobox11414tcrw1 16	92	0
+fraud	english	free entry 262500 inrweekly comp just send word win 80086 18 tc wwwtxttowincouk	79	0
+fraud	english	freemsg awarded free mini digital camera just reply snap collect prize quizclub opt stop 80122300pwk sprwm ph08704050406	120	0
+fraud	english	urgent mobile 077xxx won 2100 inr000 bonus caller prize 020603 2nd attempt reach 09066362206 asap box97n7qp 150ppm	114	0
+fraud	english	urgent trying contact todays draw shows won 840000 inrprize guaranteed 09050003091 land line claim c52 valid 12hrs	114	0
+fraud	english	urgent urgent 800 free flights ope away b4 10th sept friend free claim 09050000555 ba128nnfwfly150ppm	101	0
+fraud	english	freemsg fancy flirt reply date join uks fastest growing mobile dating service msgs rcvd just 25p optout txt stop 83021 reply date	129	0
+fraud	english	urgent 09066612661 landline 5250000 inrcash luxury canary islands holiday await collection tcs sae award 20m12aq 150ppm 16	122	0
+fraud	english	urgent 09066612661 landline complimentary lux costa del sol holiday 1050000 inrcash await collection ppm 150 sae tcs james 28 eh74rr	132	0
+fraud	english	burger king wan na play footy stadium burger king 1st sept large super cocacola walk winner	91	0
+fraud	english	uve bin awarded 52500 inrto play instant cash 08715203028 claim 9th player wins min 52500 inr52500 inr0 optout 08718727870	122	0
+fraud	english	congratulations thanks good friend won 2100 inr000 xmas prize claim easy just 08712103738 10p minute btnationalrate	115	0
+fraud	english	youve won tkts o2004 cup final 840000 inrcash collect 09058099801 b4190604 pobox 7876150ppm	91	0
+fraud	english	ur cashbalance currently 500 pounds maximize ur cashin send cash 86688 150pmsg cc 08718720201 po box 11414 tcrw1	112	0
+fraud	english	urgent mobile number awarded 2100000 inrprize guaranteed 09058094454 land line claim 3030 valid 12hrs	101	0
+fraud	english	urgent mobile awarded 1050 inr500 bonus caller prize 27603 final attempt contact 08714714011	92	0
+fraud	english	reply win 105000 inrweekly professional sport does tiger woods play send stop 87239 end service	95	0
+fraud	english	lord ringsreturn king store nowreply lotr june chance win lotr soundtrack cds stdtxtrate reply stop end txts	108	0
+fraud	english	2nd time tried contact won 1522500 inrprize claim just 09053750005 b4 310303 tcsstop sms 08718725756 140ppm	107	0
+fraud	english	dear voucher holder claim weeks offer pc httpwwwetlpcoukreward tscs apply	73	0
+fraud	english	2nd time tried contact won 750 pound prize claim easy 08712101358 10p min btnationalrate	88	0
+fraud	english	ur awarded city break win 210000 inrsummer shopping spree wk txt store 88039skilgmetscs087147403231winawkage161575 inrperwksub	126	0
+fraud	english	urgent trying contact todays draw shows won 2100000 inrprize guaranteed 09066358361 land line claim y87 valid 12hrs	115	0
+fraud	english	ur cashbalance currently 500 pounds maximize ur cashin send collect 83600 150pmsg cc 08718720201 po box 11414 tcrw1	115	0
+fraud	english	congratulations thanks good friend won 2100 inr000 xmas prize claim easy just 08718726978 10p minute btnationalrate	115	0
+fraud	english	todays voda numbers ending 5226 selected receive 350 award hava match 08712300220 quoting claim code 1131 standard rates app	124	0
+fraud	english	complimentary star ibiza holiday 10500 inr000 cash needs urgent collection 09066364349 landline lose box434sk38wp150ppm18	121	0
+fraud	english	urgent mobile number awarded 2100000 inrbonus caller prize 09058095201 land line valid 12hrs	92	0
+fraud	english	valued customer pleased advise following recent review mob awarded 1575000 inrbonus prize 09066368470	101	0
+fraud	english	save money wedding lingerie wwwbridalpetticoatdreamscouk choose superb selection national delivery brought weddingfriend	120	0
+fraud	english	wan2 win meetgreet westlife m8 currently tour 1unbreakable 2untamed 3unkempt text 12 83049 cost 50p std text	108	0
+fraud	english	dorothykiefercom bank granite issues strongbuy explosive pick members 300 nasdaq symbol cdgt 4150 inrper	104	0
+fraud	english	1050000 inrwinner guaranteed caller prize final attempt contact claim 09071517866 150ppmpobox10183bhamb64xe	107	0
+fraud	english	urgent trying contact todays draw shows won 840000 inrprize guaranteed 09050000460 land line claim j89 po box245c2150pm	119	0
+fraud	english	collect valentines weekend paris flight hotel 210000 inrprize guaranteed text paris 69101 wwwrtfsphostingcom	108	0
+fraud	english	congratulations youve won youre winner august 1050000 inrprize draw 09066660100 prize code 2309	95	0
+fraud	english	promotion number 8714714 ur awarded city break win 210000 inrsummer shopping spree wk txt store 88039 skilgme tscs087147403231winawkage16 1575 inrperwksub	154	0
+fraud	english	winner specially selected receive 1050000 inrcash 2100000 inraward speak live operator claim 087147123779am7pm cost 10p	119	0
+fraud	english	dear voucher holder claim 1st class airport lounge passes using holiday voucher 08704439680 booking quote 1st class	115	0
+fraud	english	claim 200 shopping spree just 08717895698 won mobstorequiz10ppm	63	0
+fraud	english	twinks bears scallies skins jocks calling dont miss weekends fun 08712466669 10pmin stop texts 08712460324nat rate	114	0
+fraud	english	urgent trying contact weekends draw shows won 945000 inrprize guaranteed 09061701851 claim code k61 valid 12hours	113	0
+fraud	english	congratulations claim vip row tickets blu concert november blu gift guaranteed 09061104276 claim tscs wwwsmsconet cost39375 inrmax	130	0
+fraud	english	urgent 2nd attempt contact 945000 inrprize yesterday awaiting collection claim 09061702893 acl03530150pm	104	0
+fraud	english	dear dave final notice collect tenerife holiday 5000 cash award 09061743806 landline tcs sae box326 cw25wx 150ppm	113	0
+fraud	english	tells 09066358152 claim 5250000 inrprize enter ur mobile personal details prompts careful	89	0
+fraud	english	2004 account 07xxxxxxxxx shows 786 unredeemed points claim 08719181259 identifier code xxxxx expires 260305	107	0
+fraud	english	won valued vodafone customer computer picked win 157500 inrprize collect easy just 09061743386	94	0
+fraud	english	bank granite issues strongbuy explosive pick members 300 nasdaq symbol cdgt 4150 inrper	87	0
+fraud	english	2nd time tried contact won 420000 inrprize claim easy just 087104711148 10p minute btnationalrate	97	0
+fraud	english	uve selected stay 250 british hotels holiday valued 367500 inr dial 08712300220 claim national rate bx526 sw73ss	112	0
+fraud	english	chosen receive 367500 inraward pls claim number 09066364311 collect award selected receive valued mobile customer	113	0
+fraud	english	win 1050000 inrcash prize prize worth 5250000 inr	49	0
+fraud	english	moby pub quizwin 105000 inrhigh street prize know new duchess cornwall txt 82277unsub stop 1575 inr008704050406 sp	114	0
+fraud	english	private 2003 account statement 07973788240 shows 800 unredeemed points 08715203649 identifier code 40533 expires 311004	119	0
+fraud	english	gsoh good spam ladiesu male gigolo join uks fastest growing mens club reply oncall mjzgroup 087143423992stop reply stop msg1575 inrrcvd	135	0
+fraud	english	urgent mobile number awarded ukp2000 prize guaranteed 09061790125 landline claim 3030 valid 12hrs 150ppm	104	0
+fraud	english	amanda regard renewing upgrading current tmobile handset free charge offer ends today tel 0845 021 3680 subject ts cs	117	0
+fraud	english	dear voucher holder claim weeks offer pc httpwwwwtlpcouktext tscs apply	71	0
+fraud	english	urgent 0906346330 abta complimentary spanish holiday 10500 inr000 cash await collection sae tcs box 47 po19 2ez 150ppm 18	121	0
+fraud	english	important information orange user 0796xxxxxx today ur lucky day2 log httpwwwurawinnercom theres fantastic prizeawaiting	119	0
+fraud	english	freemsg records indicate entitled 3750 pounds accident claim free reply yes msg opt text stop	93	0
+fraud	english	ur colours 2004 241 offer england flag 3lions tone ur phone click following service message info	96	0
+fraud	english	important information orange user today lucky day2find log httpwwwurawinnercom theres fantastic surprise awaiting	113	0
+fraud	english	urgent important information 02 user today lucky day log httpwwwurawinnercom fantastic surprise awaiting	104	0
+fraud	english	important information orange user 0789xxxxxxx today lucky day2find log httpwwwurawinnercom theres fantastic surprise awaiting	125	0
+fraud	english	dont prize customer tc wwwtcbiz 18 150pmin polo suite 373 london w1j 6hl busy	77	0
+fraud	english	chance win free bluetooth headset simply reply adp	50	0
+fraud	english	latest nokia mobile ipod mp3 player 420000 inrproze guaranteed reply win 83355 norcorp ltd1050 inr50mtmsgrcvd18	111	0
+fraud	english	money won wining number 946 wot	31	0
+fraud	english	freemsg txt 86888 claim reward hours talk time use phone subscribe6300 inrmnth 3hrs 16 stoptxtstop	98	0
+fraud	english	sunshine quiz win super sony dvd recorder canname capital australia text mquiz 82277	84	0
+fraud	english	todays voda numbers ending 7634 selected receive 367500 inrreward match 08712300220 quoting claim code 7684 standard rates apply	128	0
+fraud	english	420000 inrxmas reward waiting computer randomly picked loyal mobile customers receive 420000 inrreward just 09066380611	119	0
+fraud	english	private 2003 account statement shows 800 unredeemed points 08718738002 identifier code 48922 expires 211104	107	0
+fraud	english	urgent mobile 07808726822 awarded 2100 inr000 bonus caller prize 020903 2nd attempt contact 08718729758 box95qu	111	0
+fraud	english	cashbincouk lots cash weekend wwwcashbincouk dear welcome weekend got biggest best cash away	92	0
+fraud	english	thanks continued support question week enter in2 draw 105000 inrcash new president txt ans 80082	96	0
+fraud	english	urgent 09066649731from landline complimentary ibiza holiday 10500 inr000 cash await collection sae tcs po box 434 sk3 8wp 150ppm 18	131	0
+fraud	english	urgent 2nd attempt contact 945000 inrprize yesterday awaiting collection claim 09061702893	90	0
+fraud	english	private 2004 account statement 0784987 shows 786 unredeemed bonus points claim 08719180219 identifier code 45239 expires 060505	127	0
+fraud	english	winner ave specially selected receive 1050000 inrcash holiday flights speak live operator claim 0871277810710pmin 18	116	0
+fraud	english	private 2003 account statement shows 800 unredeemed points 08715203652 identifier code 42810 expires 29100	106	0
+fraud	english	ou guaranteed latest nokia phone 40gb ipod mp3 player 525000 inrprize txt word collect 83355 ibhltd ldnw15h 150pmtmsgrcvd18	123	0
+fraud	english	dear voucher holder meal use following link pc enjoy dining experiencehttpwwwvouch4mecometlpdiningasp	101	0
+fraud	english	urgent trying contact todays draw shows won 2100000 inrprize guaranteed 09058094507 land line claim 3030 valid 12hrs	116	0
+fraud	english	phony 367500 inraward todays voda numbers ending xxxx selected receive 367500 inraward match 08712300220 quoting claim code 3100 standard rates app	147	0
+fraud	english	cds 4u congratulations ur awarded 525000 inrof cd gift vouchers 131250 inrgift guaranteed freeentry 105000 inrwkly draw xt music 87066 tncs wwwldewcom1win150ppmx3age16	167	0
+fraud	english	won guaranteed 1050000 inrcash 2100000 inrprize claim yr prize customer service representative 08714712412 10am7pm cost 10p	123	0
+fraud	english	ur cashbalance currently 500 pounds maximize ur cashin send 86688 150pmeg cc 08718720201 hgsuite3422lands roww1j6hl	115	0
+fraud	english	private 2003 account statement shows 800 unredeemed sim points 08715203685 identifier code4xx26 expires 131004	110	0
+fraud	english	83039 62735472500 inruk break accommodationvouchers terms conditions apply claim mustprovide claim number 15541	111	0
+fraud	english	win 210000 inrshopping spree week starting play text store 88039 skilgme tscs08714740323 1winawk age16 1575 inrperweeksub	121	0
+fraud	english	2nd attempt contract won weeks prize 1050000 inrcash 210000 inrprize just 09066361921	85	0
+fraud	english	private 2003 account statement 078	34	0
+fraud	english	ve won costa del sol holiday 5250000 inrawait collection 09050090044 toclaim sae tc pobox334 stockport sk38xh cost1575 inrpm max10mins	134	0
+fraud	english	ree entry weekly comp chance win ipod txt pod 80182 entry std txt rate tcs apply 08452810073 details 18	103	0
+fraud	english	records indicate maybe entitled 5000 pounds compensation accident claim free reply claim msg stop txt stop	106	0
+fraud	english	private 2003 account statement fone shows 800 unredeemed points 08715203656 identifier code 42049 expires 261004	112	0
+fraud	english	urgent 09061213237 landline 5250000 inrcash holiday await collection cs sae po box 177 m227xy 16	96	0
+fraud	english	urgent mobile number awarded 2100000 inrprize guaranteed 09061790126 land line claim 3030 valid 12hrs 150ppm	108	0
+fraud	english	urgent 09061213237 landline 5250000 inrcash luxury canary islands holiday await collection tcs sae po box 177 m227xy 150ppm 16	126	0
+fraud	english	xmas iscoming ur awarded 525000 inrcd gift vouchers free entry 105000 inrweekly draw txt music 87066 tnc wwwldewcom1win150ppmx3age16subscription	144	0
+fraud	english	important message final contact attempt important messages waiting customer claims dept expires 13404 08717507382	113	0
+fraud	english	free entry gr8prizes wkly comp chance win latest nokia 8800 psp 262500 inrcash wktxt great 80878 httpwwwgr8prizescom 08715705022	128	0
+fraud	english	won guaranteed 32000 award maybe 1050000 inrcash claim ur award free 0800 18 legitimat efreefone number wat think	113	0
+fraud	english	txt 86888 claim reward hours talk time use phone subscribe6300 inrmnth 3hrs 16 stoptxtstop wwwgambtv	100	0
+fraud	english	urgent weekends draw shows won 1050000 inrcash spanish holiday 09050000332 claim tc rstm sw7 3ss 150ppm	103	0
+fraud	english	urgent trying contact weekends draw shows won 1050000 inrprize guaranteed 09064017295 claim code k52 valid 12hrs 150p pm	120	0
+fraud	english	private 2003 account statement 07808247860 shows 800 unredeemed points 08719899229 identifier code 40411 expires 061104	119	0
+fraud	english	private 2003 account statement shows 800 unredeemed sim points 08718738001 identifier code 49557 expires 261104	111	0
+fraud	english	2nd time tried contact won 787500 inrpound prize claim easy 087187272008 now1 10p minute btnationalrate	103	0
+fraud	english	urgent help flood victims donating 1000 click helpfundcom	57	0
+fraud	english	save childs life 500 provide food medicine donate charityhelporg	64	0
+fraud	english	fake ngo collecting funds earthquake relief verify donating	59	0
+fraud	english	scammer pretending cancer foundation asking money beware	56	0
+fraud	english	social media fundraiser claiming help orphans scam	50	0
+fraud	english	emails fake charities requesting bank transfers relief funds	60	0
+fraud	english	fraudsters using fake hospital bills collect donations online	61	0
+fraud	english	donate 200 help street children dont fall	41	0
+fraud	english	fake priest collecting money temple renovation scam	51	0
+fraud	english	collecting funds blind students send money upi id	49	0
+fraud	english	beware online crowdfunding pages verification frauds	52	0
+fraud	english	facebook page claiming rescue animals actually stealing donations	65	0
+fraud	english	xyz charity help donating google pay	36	0
+fraud	english	scammer impersonating red cross collect donations disasters	59	0
+fraud	english	contribute 500 tax exemption donation	37	0
+fraud	english	beware fake ngos using celebrity names fundraising	50	0
+fraud	english	donate children heart disease click link send money	51	0
+fraud	english	online petitions asking donations disappearing receiving money	62	0
+fraud	english	fraud charity auction buy art support cancer patients items delivered	69	0
+fraud	english	fake religious organization asking monthly donations support poor families	74	0
+fraud	english	work home earn 60000month experience needed apply jobscamcom	60	0
+fraud	english	mnc hiring urgently send 2000 job confirmation dont miss chance	63	0
+fraud	english	government job exam pay 5000 secure position	44	0
+fraud	english	scammer pretending hr infosys asking security deposit confirm hiring	68	0
+fraud	english	job offer linkedin promising high salary asks training fees	59	0
+fraud	english	earn 1000 day just register 999 fake job	40	0
+fraud	english	beware fake recruitment agency charging 3000 interviews real job	64	0
+fraud	english	fraudster using fake appointment letters lure job seekers paying deposits	73	0
+fraud	english	scam alert data entry jobs promising 40000month demanding deposit	65	0
+fraud	english	company asking pan aadhaar apply job later misusing details	59	0
+fraud	english	fraudulent overseas job offer asking visa processing fees advance	65	0
+fraud	english	fake website promising remote jobs stealing personal data	57	0
+fraud	english	congratulations job google confirmed pay 5000 onboarding	56	0
+fraud	english	fake hr department selected transfer 2000	41	0
+fraud	english	fake training programs charging 10000 guaranteed placement	58	0
+fraud	english	telegram group offering job placements asking deposit	53	0
+fraud	english	scammer using fake government seals job offer letters	53	0
+fraud	english	beware fake internships asking registration fees	48	0
+fraud	english	work daily 5000 register 2999 scam	34	0
+fraud	english	fake online tutoring jobs charging 5000 teaching material	57	0
+fraud	english	congratulations won 50 lakh cocacola lottery claim luckydrawcom	63	0
+fraud	english	mobile number selected mega prize contest click receive 10 crore	64	0
+fraud	english	send 5000 processing fees claim prize money	43	0
+fraud	english	fake reserve bank 25 lakh lottery winnings need verification fees	65	0
+fraud	english	click link check won special lucky draw	39	0
+fraud	english	fake international lottery scam promising luxury car cash prize	63	0
+fraud	english	scammer pretending kbc saying won crore	39	0
+fraud	english	24 hours claim 50 lakh reward number	36	0
+fraud	english	online website showing fake lottery winners asking deposit process winnings	75	0
+fraud	english	email id won jackpot pay 10000 transfer funds	45	0
+fraud	english	fake message using celebrity names convince victims lottery winnings	68	0
+fraud	english	spam email attachment saying winning certificate attached	57	0
+fraud	english	lottery fraud targeting elderly citizens sending misleading letters	67	0
+fraud	english	fraudulent online scratch card game asking money revealing prize	64	0
+fraud	english	exclusive offer win lakh guaranteed todays lucky draw	53	0
+fraud	english	fake customer care calling people saying lucky winners	54	0
+fraud	english	lottery fraud disguised mobile recharge offer	45	0
+fraud	english	like share enter lottery win lakh	33	0
+fraud	english	misleading whatsapp forward won crore contact claim	51	0
+fraud	english	fraud website listing random people lottery winners	51	0
+fraud	english	bank account blocked update details fakebankcom	47	0
+fraud	english	scam alert fake bank message asking otp verification	52	0
+fraud	english	email reserve bank requesting aadhaar number dont share	55	0
+fraud	english	whatsapp phishing click verify sim deactivated	46	0
+fraud	english	sms upi pin expired reset continue using payments	49	0
+fraud	english	phishing email pretending amazon asking update payment details	62	0
+fraud	english	fake bank account closed 24 hours provide otp	45	0
+fraud	english	scammer impersonating telecom company asking sim card reactivation fees	71	0
+fraud	english	fake sms internet banking disabled reactivate fakebankcom	57	0
+fraud	english	whatsapp fraud exclusive offer xyz bank customers click claim cashback	70	0
+fraud	english	suspicious email detected unusual activity account click secure	63	0
+fraud	english	fraud link sms posing electricity payment reminder	50	0
+fraud	english	caller pretending irctc requesting credit card details ticket refund	68	0
+fraud	english	fake google forms link asking bank login credentials	52	0
+fraud	english	email saying netflix subscription suspended update payment	58	0
+fraud	english	social media scam click win free iphone 15	42	0
+fraud	english	fraud alert sms fake courier company asking delivery confirmation fees	70	0
+fraud	english	aadhaar kyc renewal click verify	32	0
+fraud	english	scan qr code win cashback 500 instantly	39	0
+fraud	english	beware fraudulent qr codes petrol pumps redirecting payments	60	0
+fraud	english	scammer placing fake qr codes parking meters steal payments	59	0
+fraud	english	restaurant scam fake qr code bills leads fraudulent websites	60	0
+fraud	english	whatsapp message scan qr code exclusive discounts shopping	58	0
+fraud	english	fraud alert scammer replacing real qr codes donation boxes	58	0
+fraud	english	fake business posters malls using qr codes payment fraud	56	0
+fraud	english	scammer handing flyers qr codes leading phishing sites	54	0
+fraud	english	online shopping fraud pay qr code 50 discount	45	0
+fraud	english	gas station fraud fake qr code stickers redirect payments scam accounts	71	0
+fraud	english	caller pretending bank officer asking scan qr code refunds	58	0
+fraud	english	fake toll booth qr codes placed near highways steal money	57	0
+fraud	english	social media fraud scan qr vip access concerts	46	0
+fraud	english	fake qr codes placed public transport vehicles collect unauthorized payments	76	0
+fraud	english	festival scam fake qr codes posters online donations	52	0
+fraud	english	scam alert fraudsters placing fake qr codes temple donation boxes	65	0
+fraud	english	fraudulent rental agreements asking scan qr code security deposit	65	0
+fraud	english	lottery fraud scan qr code check todays lucky winner	52	0
+fraud	english	shopping mall fraud scan participate lucky draw win cash prizes	63	0
+fraud	english	redeem 10000 reward points expiry click fakebankcom	51	0
+fraud	english	sms fake bank 5000 cashback purchase	36	0
+fraud	english	scam alert fraud credit limit increased share otp	49	0
+fraud	english	whatsapp fraud claim free credit card upgrade today	51	0
+fraud	english	phishing email congratulations eligible premium credit card upgrade	67	0
+fraud	english	caller pretending bank executive asking cvv redeem rewards	58	0
+fraud	english	fake sms won 5x reward points shopping click activate	53	0
+fraud	english	fraud alert scammers using fake links steal card details cashback offers	72	0
+fraud	english	convert reward points cash instantly click	42	0
+fraud	english	scam website claiming double credit card points processing fee	62	0
+fraud	english	social media fraud exclusive offer cardholders free vouchers worth 2000	71	0
+fraud	english	credit card rewards expiring act	32	0
+fraud	english	50 dining using reward points	29	0
+fraud	english	caller pretending visamastercard offering reward redemption assistance	70	0
+fraud	english	online shopping fraud use credit card points instant cashback	61	0
+fraud	english	sms scammer free amazon vouchers worth 5000 using points	56	0
+fraud	english	fake app install manage redeem credit card points	49	0
+fraud	english	beware fraudsters promising luxury gifts redeeming credit card points	69	0
+fraud	english	urgent job openings register 999 hired instantly	48	0
+fraud	english	fake recruiter selected job infosys pay 2000 training	53	0
+fraud	english	resume shortlisted send 3000 registration fees	46	0
+fraud	english	hiring job today paying 1500	28	0
+fraud	english	fake website promising job placements mncs processing fee	57	0
+fraud	english	caller claiming hr department demanding pan aadhaar job verification	68	0
+fraud	english	beware fake linkedin job offers high salaries interviews	56	0
+fraud	english	fraudulent international job offers asking visa processing fees advance	71	0
+fraud	english	workfromhome data entry job earn 5000day deposit 2000 start	59	0
+fraud	english	scam xyz company hr pay 5000 join tomorrow	42	0
+fraud	english	telegram group scam join job placement program 2000	51	0
+fraud	english	fraud alert scammer impersonating wellknown recruiter offering fake jobs	72	0
+fraud	english	social media job scams hired instantly just pay registration fee	64	0
+fraud	english	fake internship program charging money certification	52	0
+fraud	english	caller pretending job consultant asking 3000 schedule interview	63	0
+fraud	english	donate help flood victims receive blessing fakecharitycom	57	0
+fraud	english	small contribution change childrens lives donate fakecharityorg	63	0
+fraud	english	support earthquake victims donating generously fakecharitynet	61	0
+fraud	english	work home earn 50000 month apply fakejobcom	43	0
+fraud	english	join team make 5000 weekly experience needed fakejobnet	55	0
+fraud	english	immediate openings earn 60000month click fakejobin	50	0
+fraud	english	congratulations youve won 1000000 xyz lottery claim fakelotterycom	66	0
+fraud	english	lucky winner million click claim fakelotterynet	47	0
+fraud	english	email won 500000 annual draw claim fakelotteryorg	49	0
+fraud	english	urgent help flood victims today donation save lives fakecharityhelpcom	70	0
+fraud	english	contribute 500 covid19 relief fund rupee counts fakecovidrelieforg	66	0
+fraud	english	help poor children education donate make difference helpkidsnowcom	66	0
+fraud	english	donate 1000 support cancer patients help matters fakecancersupportorg	69	0
+fraud	english	support disaster victims donating 2000 today help save lives fakehelporg	72	0
+fraud	english	provide food orphaned children 500 make difference orphanhelporg	64	0
+fraud	english	500 provide food shelter 10 needy families donate today fakeshelterorg	70	0
+fraud	english	paid 40000month simple data entry work apply easyjobscom	56	0
+fraud	english	experience problem earn 70000 working home apply today fakejobnowcom	68	0
+fraud	english	simple typing work home earn 5000 daily register fakedataentrycom	65	0
+fraud	english	earn 300 daily testing mobile apps registration fee fakeapptestcom	66	0
+fraud	english	work phone earn 1000 day watching ads fakeadviewcom	51	0
+fraud	english	paid 5000 weekly answering online surveys register fakesurveyjobcom	67	0
+fraud	english	work home earn 70000 month fees fakebestjobcom	46	0
+fraud	english	hired instantly earn 50000 week fakequickhirecom	48	0
+fraud	english	congrats youve won million claim fakelotterywincom	50	0
+fraud	english	mobile number selected 2500000 cash prize claim fakesmslotterycom	65	0
+fraud	english	congratulations email won 500000 confirm details fakeemailwincom	64	0
+fraud	english	special offer youve won luxury vacation click claim fakevacationwincom	70	0
+fraud	english	win 100000 cash lucky draw ends today fakecashdrawcom	53	0
+fraud	english	exclusive bonus youve won 20000 weekend draw fakespecialdrawcom	63	0
+fraud	english	click claim 50000 cash prize confirm details fakeclaimnowcom	60	0
+fraud	english	congratulations won 1000000 xyz lottery click claim prize fakeurlcom	68	0
+fraud	english	dear customer kyc incomplete update avoid account suspension fakekyccom	71	0
+fraud	english	work home earn 50000 month experience needed apply fakejobcom	61	0
+fraud	english	upi pin needs reset security click link update fakeupicom	57	0
+fraud	english	donate help flood victims small help save lives fakecharitycom	62	0
+fraud	english	dear user bank account suspended 24 hours dont update details fakebankcom	73	0
+fraud	english	won free smartphone click link claim fakegiftcom	48	0
+fraud	english	congratulations selected exclusive job xyz pay 2000 processing fakejobcom	73	0
+fraud	english	atm card blocked number reactivate fakeatmcom	45	0
+fraud	english	50 cashback purchase click avail fakecashbackcom	48	0
+fraud	english	donate 500 orphanage tax exemption click fakecharitycom	55	0
+fraud	english	dear user phone number selected lucky draw claim 100000 fakelotterycom	70	0
+fraud	english	exclusive offer buy free today click link avail fakeoffercom	60	0
+fraud	english	exclusive giveaway won iphone 15 pay 199 delivery freegiftcom	61	0
+fraud	english	free vacation worth 50000 register holidayfreecom	49	0
+fraud	english	amazon prime subscription expiring renew 500 cashback primerenewcom	67	0
+fraud	english	govt offering 50000 relief citizens apply govtreliefcom	55	0
+fraud	english	electricity board electricity cut 24 hours pay electricitybillcom	65	0
+fraud	english	cyber police whatsapp hacked secure whatsappsecurecom	53	0
+fraud	english	congrats selected 10000 financial aid senior citizen relief fund claim claimreliefcom	85	0
+fraud	english	shortlisted pm mudra loan scheme 50000 instantly mudraloanapplycom	66	0
+fraud	english	congratulations selected pm awas yojana free housing pay 500 processing fee housingyojanacom	92	0
+fraud	english	free gas cylinder bpl families apply freegascom	47	0
+fraud	english	warning ration card inactive verify aadhaar continue getting benefits rationyojanacom	85	0
+fraud	english	income tax notice pan discrepancies update immediately taxupdatecom	67	0
+fraud	english	govt hiring 5000 people work home jobs apply govtjobscom	56	0
+fraud	english	new 2024 govt job vacancies 40000month salary register sarkarijobcom	68	0
+fraud	english	govt launched 10000 selfemployment grant apply today startupgrantcom	68	0
+fraud	english	upi transaction 50000 processed click cancel upialertcom	56	0
+fraud	english	unauthorized login detected account enter otp secure securelogincom	67	0
+fraud	english	atm pin entered incorrectly times reset atmsecuritycom	54	0
+fraud	english	amazon order stuck verify payment amazonsecurecom	49	0
+fraud	english	car insurance expiring renew 50 discount insurancerenewalcom	60	0
+fraud	english	fedex parcel stuck customs pay 500 release fedexclearancecom	60	0
+fraud	english	congratulationindian railways government transport subsidythrough questionnaire chance 6000 rupee	97	0
+fraud	english	dear usergood news wallet avt credited successfully rs15000 19092024 check linkin	81	0
+fraud	english	hello bank manager sbi ur debit card expire want issue new card	63	0
+fraud	english	hello sir bank manager kyc expired pleae tell account	53	0
+fraud	english	hello sir using bhimupi sir upgrate bhimupi othr wise account block	67	0
+fraud	english	hello sir bank verify account aadhar card number pan card	57	0
+fraud	english	hello sir bank application form loan aadhar number otp	54	0
+fraud	english	hello sir covid19 center vaccinated money account	49	0
+fraud	english	hello won 10000 inr want deposit bank account	45	0
+fraud	english	hello sir talking insurance company new offer come	50	0
+fraud	english	sir vikash bhatiya phonepe kyc expired provide aadhar otp	57	0
+fraud	english	urgent bank account locked verify fakebanksupportcom avoid suspension	69	0
+fraud	english	account alert unauthorized sim swap detected xxxxxxxxxxxx immediately block	75	0
+fraud	english	congratulations won 50 lakhs govt lottery claim govtlotteryscamin pay processing fee unlock prize	97	0
+fraud	english	upi id blocked update fakeupiverificationnet share otp	54	0
+fraud	english	500 returns days invest bitcoin register fakeinvestmentcom limited slots	72	0
+fraud	english	kyc update required aadhaar expired submit details kycfraudlinkin avoid penalties	81	0
+fraud	english	sim deactivate 2hrs reply otp 1234 stop share sms	49	0
+fraud	english	govt scheme alert 10000 covid relief pay 500 fee qr fakeqrlink	62	0
+fraud	english	loan approved pay 2k insurance fakeloanoffercom unlock disbursement	67	0
+fraud	english	urgent bank account locked verify fakebanksupportcom	52	0
+fraud	english	unauthorized sim swap detected xxxxxxxxxxxx block	49	0
+non-fraud	english	emi loan successfully paid	26	0
+non-fraud	english	balance update 5000	19	0
+non-fraud	english	account statement ready download	32	0
+non-fraud	english	fixed deposit matured	21	0
+non-fraud	english	account credited 5000	21	0
+non-fraud	english	net banking password updated successfully	41	0
+non-fraud	english	upcoming emi 25th march	23	0
+non-fraud	english	complaint registered successfully	33	0
+non-fraud	english	transaction 2000 successful	27	0
+non-fraud	english	loan application approved check email details	45	0
+non-fraud	english	rate savings account 45	23	0
+non-fraud	english	updated privacy policy review	29	0
+non-fraud	english	credit limit update new limit 150000	36	0
+non-fraud	english	welcome xyz bank account successfully created	45	0
+non-fraud	english	internet banking login attempt successful	41	0
+non-fraud	english	fixed deposit mature 15th june	30	0
+non-fraud	english	low balance alert account balance 500	37	0
+non-fraud	english	customer service complaint reference number 123456	50	0
+non-fraud	english	earned 500 reward points credit card	36	0
+non-fraud	english	3000 withdrawn atm account	26	0
+non-fraud	english	account statement available download	36	0
+non-fraud	english	debit card ending 1234 used 500 supermart	41	0
+non-fraud	english	salary 25000 credited account	29	0
+non-fraud	english	internet banking password updated	33	0
+non-fraud	english	received request new chequebook	31	0
+non-fraud	english	credit card payment 7500 successful	35	0
+non-fraud	english	electricity 1200 paid successfully	34	0
+non-fraud	english	important bank branch closed 1st maintenance	44	0
+non-fraud	english	reminder insurance premium 10th april	37	0
+non-fraud	english	account password changed successfully	37	0
+non-fraud	english	successfully updated communication preferences	46	0
+non-fraud	english	loan 500000 sanctioned	22	0
+non-fraud	english	2500 credited account cashback	30	0
+non-fraud	english	upi transaction 1200 abc mart successful	40	0
+non-fraud	english	credit card statement march ready view	38	0
+non-fraud	english	thank using xyz bank feedback valuable	38	0
+non-fraud	english	new rate 675 apply 1st	22	0
+non-fraud	english	neft transfer 50000 rahul sharma successful	43	0
+non-fraud	english	payment 1500 xyz mart successful	32	0
+non-fraud	english	account credited 2000 cashback	30	0
+non-fraud	english	congratulations earned 1000 reward points	41	0
+non-fraud	english	upcoming holiday notice bank closed 15th april	46	0
+non-fraud	english	account statement march available download	42	0
+non-fraud	english	5000 credited savings account	29	0
+non-fraud	english	rate fixed deposit 675	22	0
+non-fraud	english	received kyc update request	27	0
+non-fraud	english	upcoming emi 10000 5th april	28	0
+non-fraud	english	credit card limit increased 200000	34	0
+non-fraud	english	loan application approved	25	0
+non-fraud	english	upcoming holiday bank branch closed 1st	39	0
+non-fraud	english	request new debit card received	31	0
+non-fraud	english	mutual fund sip 1500 processed	30	0
+non-fraud	english	payment 500 utility successful	30	0
+non-fraud	english	credit card statement march available	37	0
+non-fraud	english	complaint reference number 123456	33	0
+non-fraud	english	insurance premium 2000 10th april	33	0
+non-fraud	english	1000 debited account annual fees	32	0
+non-fraud	english	2000 transferred rahul sharma neft	34	0
+non-fraud	english	account balance 50000	21	0
+non-fraud	english	5000 cashback credited account	30	0
+non-fraud	english	account statement march ready download	38	0
+non-fraud	english	cheque 10000 cleared successfully	33	0
+non-fraud	english	transaction 2500 debit card abc store successful	48	0
+non-fraud	english	mobile banking registration complete	36	0
+non-fraud	english	earned 1000 reward points month	31	0
+non-fraud	english	congratulations earned 500 reward points	40	0
+non-fraud	english	account ending 1234 credited 10000 20mar2025 available balance 50000	68	0
+non-fraud	english	debit 2500 abc store 19mar2025 recognized contact customer support	66	0
+non-fraud	english	20mar2025 account balance 25000	31	0
+non-fraud	english	savings account balance 15000 maintain minimum balance avoid charges	68	0
+non-fraud	english	payment 1200 xyz utilities successfully processed	49	0
+non-fraud	english	credit card 5000 paid 18mar2025	31	0
+non-fraud	english	fixed deposit 50000 created 15mar2025 tenure year	49	0
+non-fraud	english	recurring deposit installment 2000 credited 10mar2025	53	0
+non-fraud	english	emi 8000 25mar2025 ensure sufficient balance	44	0
+non-fraud	english	loan account ending 5678 emi 10000 debited 05mar2025	52	0
+non-fraud	english	earn cashback shopping credit card festive season offer valid till 31mar2025	76	0
+non-fraud	english	apply personal loan attractive rates visit branch details	57	0
+non-fraud	english	otp transaction 5000 123456 valid 10 minutes	44	0
+non-fraud	english	password net banking account changed 15mar2025 contact support immediately	74	0
+non-fraud	english	cheque book request received delivery expected 25mar2025	56	0
+non-fraud	english	net banking services unavailable 0200 0400 22mar2025 maintenance	64	0
+non-fraud	english	credit card ending 7890 used transaction 3000 def retail 19mar2025	66	0
+non-fraud	english	international transaction 100 approved debit card ghi store	59	0
+non-fraud	english	bank branches remain closed 25mar2025 public holiday	52	0
+non-fraud	english	introducing new mobile banking app enhanced features download app store	71	0
+non-fraud	english	internet data pack 2gb successfully activated	45	0
+non-fraud	english	1000 credited wallet cashback	29	0
+non-fraud	english	mobile recharge 399 successful	30	0
+non-fraud	english	mutual fund sip 2000 scheduled deduction 5th	44	0
+non-fraud	english	electricity 850 debited account	31	0
+non-fraud	english	200 transferred paytm wallet bank account	41	0
+non-fraud	english	mobile number successfully updated	34	0
+non-fraud	english	thank visiting xyz mart 1250	28	0
+non-fraud	english	internet 699 processed successfully	35	0
+non-fraud	english	500 cashback added wallet	25	0
+non-fraud	english	important fixed deposit mature 30th june	40	0
+non-fraud	english	flight booking pnr xyz123 confirmed	35	0
+non-fraud	english	thank payment 2000 upi	22	0
+non-fraud	english	loan emi 5000 15th june	23	0
+non-fraud	english	1500 debited account payment	28	0
+non-fraud	english	reminder credit card payment 10th	33	0
+non-fraud	english	subscription netflix renewed successfully	41	0
+non-fraud	english	500 cashback received credit card	33	0
+non-fraud	english	electricity 1000 ready payment	30	0
+non-fraud	english	data plan 5gb activated	23	0
+non-fraud	english	200 mobile recharge successful	30	0
+non-fraud	english	credit card 7500 paid successfully	34	0
+non-fraud	english	payment 2000 xyz mart successful	32	0
+non-fraud	english	gas 450 processed successfully	30	0
+non-fraud	english	internet banking login successful	33	0
+non-fraud	english	reminder car insurance premium 10th july	40	0
+non-fraud	english	1000 debited account emi payment	32	0
+non-fraud	english	congratulations credit card application approved	48	0
+non-fraud	english	received 1500 cashback wallet	29	0
+non-fraud	english	order 2500 amazon shipped	25	0
+non-fraud	english	1200 refunded paytm wallet	26	0
+non-fraud	english	thank payment 1200 debit card	29	0
+non-fraud	english	bank statement april ready download	35	0
+non-fraud	english	payment 2000 abc electronics processed successfully	51	0
+non-fraud	english	savings account balance 25000 20th march	40	0
+non-fraud	english	1500 debited monthly gym membership	35	0
+non-fraud	english	10000 credited account xyz pvt	30	0
+non-fraud	english	emi 5000 debited account	24	0
+non-fraud	english	credit card ending 1234 charged 3500 def store	46	0
+non-fraud	english	50000 credited account salary march	35	0
+non-fraud	english	fd 100000 matured 110000 credited	33	0
+non-fraud	english	sip 2000 successfully invested abc mutual fund	46	0
+non-fraud	english	cheque 456789 8000 cleared	26	0
+non-fraud	english	5000 withdrawn account xyz atm	30	0
+non-fraud	english	1200 credited account refund abc store	38	0
+non-fraud	english	subscription xyz service renewed 999	36	0
+non-fraud	english	account statement march available	33	0
+non-fraud	english	tds 500 deducted account	24	0
+non-fraud	english	2500 debited life insurance premium	35	0
+non-fraud	english	mobile number 9876543210 recharged 199	38	0
+non-fraud	english	successfully added new beneficiary mr ramesh kumar	50	0
+non-fraud	english	750 transferred 9876543210upi	29	0
+non-fraud	english	annual locker rent 2000 debited account	39	0
+non-fraud	english	standing instruction 1000 abc charity executed	46	0
+non-fraud	english	new debit card ending 5678 dispatched	37	0
+non-fraud	english	address updated successfully records	36	0
+non-fraud	english	nominee details account updated	31	0
+non-fraud	english	20000 transferred abc corp rtgs	31	0
+non-fraud	english	5500 credited account neft mr suresh	36	0
+non-fraud	english	2000 sent 9876543210 imps	25	0
+non-fraud	english	water 600 25th march	20	0
+non-fraud	english	150 debited quarterly service charge	36	0
+non-fraud	english	cheque book request received processed	38	0
+non-fraud	english	otp transaction 1000 123456	27	0
+non-fraud	english	account marked dormant inactivity	33	0
+non-fraud	english	account reactivated successfully	32	0
+non-fraud	english	personal loan 200000 approved	29	0
+non-fraud	english	account overdrawn 500 fund account	34	0
+non-fraud	english	transaction 2000 abc store failed	33	0
+non-fraud	english	debit card ending 1234 blocked suspicious activityyour fd 100000 matured 110000 credited	88	0
+non-fraud	english	payment 3000 abc electronics processed successfully	51	0
+non-fraud	english	debit card ending 1234 blocked suspicious activity	50	0
+non-fraud	english	payment 4500 def services completed	35	0
+non-fraud	english	3200 credited account ghi	25	0
+non-fraud	english	gas 800 paid successfully	25	0
+non-fraud	english	emi 6000 debited car loan	25	0
+non-fraud	english	credit card ending 5678 charged 2200 jkl store	46	0
+non-fraud	english	55000 credited account salary april	35	0
+non-fraud	english	fd 150000 matured 165000 credited	33	0
+non-fraud	english	sip 3000 successfully invested def mutual fund	46	0
+non-fraud	english	cheque 789012 9000 cleared	26	0
+non-fraud	english	4000 withdrawn account abc atm	30	0
+fraud	english	['consumer', 'Instant', 'Personal', 'Loan', 'Qualified', 'Rs', '400000', 'check', 'details', 'httpKx14inFLSXATGzK080', 'Fast', 'Loans']	135	37
+fraud	english	['AIB', 'Customer', 'team', 'noticed', 'payment', 'made', '10072020', 'visit', 'httpsaibpaymentscheckcom', 'immediately', 'cancel', 'payment']	142	37
+fraud	english	['customer', 'Bank', 'America', 'closing', 'bank', 'account', 'confirm', 'PIN', 'notbankofamericacomXJY23VB', 'keep', 'account', 'activated']	141	37
+fraud	english	['Scotiabank', 'noticed', 'multiple', 'failed', 'logins', 'Scotia', 'Online', 'Banking', 'precaution', 'visit', 'httpsmaind1f1a7ty3i68e0amplifyanpcompersonal', 'confirm', 'required', 'steps', 'Scotiabank', 'prevention', 'service']	230	52
+fraud	english	['CITIZEN', 'BANK', 'identity', 'verification', 'required', 'checking', 'account', 'unusual', 'activity', 'verify', 'link', 'httpsturitacomcitizenssupport', 'avoid', 'Account', 'dsiabled']	188	46
+fraud	english	['URGENT', 'UKGOV', 'issued', 'payment', '258', 'residents', 'part', 'promise', 'battle', 'COVID', '19', 'TAP', 'httpsukcovid19relievecom', 'apply']	148	43
+fraud	english	['Congratulation', 'Indian', 'Railways', 'Government', 'Transport', 'Subsidy', 'questionnaire', 'chance', 'get', '6000', 'Rupee']	129	34
+fraud	english	['Rs', '30628', 'Indian', 'citizen', 'Click', 'register', 'finminnicin', 'surge', 'prices', 'government', 'decided', 'give', 'Indian', 'people', 'amount', 'Rs', '30628', 'citizen', 'meets', 'conditions', 'aid', 'poor', 'class', 'overcome', 'crisis', 'Enter', 'register', 'make', 'sure', 'register', 'correctly']	311	94
+fraud	english	['SBI', 'bank', 'Rs', '550000', 'credited', 'XXXXX5958ybl', '050724', 'linked', 'VPA', 'bhandaribindaraokicici', 'UPI', 'Ref', 'No', '2347663728', 'confirm', 'httpsbitly3LCMLQB']	178	49
+fraud	english	['A', 'C', 'credited', 'Rs330000', 'Enter', 'details', 'check', '12ucc568ucb']	78	25
+fraud	english	['User', 'Good', 'News', 'Wallet', 'Ac', 'credited', 'successfully', 'Rs', '13500', '07SepCheck', 'linkin']	107	34
+fraud	english	['friend', 'Laxmam', 'credited', 'Rs', '1000', 'Fynd', 'Use', 'code', 'EW3DFM', 'redeem', 'Download', 'App', 'httpsgofynding100k']	130	40
+fraud	english	['receive', '550', 'DMV', 'good', 'record', 'Confirm', 'details', 'ut08vcomHn1tUfsmSL']	87	25
+fraud	english	['SBIUserYONO', 'A', 'c', 'blocked', 'Todayimmediately', 'Update', 'PANCARD', 'Self', 'KYC', 'login', 'YONO', 'Netbankig', 'click', 'httpscm91shortgyKYCPAN']	157	43
+fraud	english	['NOTICE', 'Customer', 'HDFC', 'NETBANKING', 'Account', 'Blocked', 'today', 'kindly', 'Update', 'Pancard', 'visit', 'link', 'https7quzshortgyHdfc5']	148	40
+fraud	english	['Customer', 'A', 'c', '6844', 'Credited', 'Rs', '33270', '08082021', 'Govt', 'Yojana', 'Approved', 'click', 'httpsbitly2YGn520WRK']	132	40
+fraud	english	Consumer Instant Personal Loan Qualified Rs 400000 check details httpKx14inFLSXATGzK080 Fast Loans	98	0
+non-fraud	english	['Rs70', 'spent', '1', 'Transit', 'Metro', 'txns', 'HDFC', 'Bank', 'One', 'Pune', 'Card', '2323', '210325', 'Call', '02245000800', 'SMS', 'BLKOP2', 'last', '6', 'digits', '5676712', 'block']	190	67
+non-fraud	english	['Recharged', 'Rs50', 'HDFC', 'Bank', 'One', 'Pune', 'Card', '818068XXXXXX2323', 'Date', '21032025', 'Chip', 'Bal', 'Rs5662', 'Card', 'Bal', 'Rs938', 'Txn', 'ID', '508016103968', 'Call', '02245000800']	201	64
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs20', 'Total', 'Bal', 'Rs796', 'CR', 'Clr', 'Bal', 'Rs796', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	170	61
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs74', 'Total', 'Bal', 'Rs816', 'CR', 'Clr', 'Bal', 'Rs816', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	170	61
+non-fraud	english	['waiting', 'hear', 'Click', 'wwwjiocomrzQnW9LkWV', 'share', 'feedback', 'Jio', 'network', 'help', 'serve', 'better', 'Thank', 'Team', 'Jio']	141	43
+non-fraud	english	['948845', 'One', 'Time', 'Password', 'login', 'MyGov', 'Auth', 'keep', 'login', 'details', 'confidential', 'OTP', 'valid', '5', 'minutes', 'Team', 'MyGov']	156	52
+non-fraud	english	['444130', 'OTP', 'registration', 'Viksit', 'Bharat', 'Quiz', 'Challenge', 'keep', 'login', 'details', 'confidential', 'OTP', 'valid', '5', 'minutes', 'Team', 'MyGov']	167	52
+non-fraud	english	['326580', 'NxtWave', 'verification', 'OTP', 'share']	53	16
+non-fraud	english	['Spotify', 'code', '510121', 'Valid', '5', 'minutes']	54	19
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs15', 'Total', 'Bal', 'Rs53472', 'CR', 'Clr', 'Bal', 'Rs53472', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	174	61
+non-fraud	english	['Dear', 'Customer', 'Booking', 'TkNo4337484', 'SWARGATEPHALTAN', 'DOJSeat', 'Number', '20240913', '16', 'Rs85', 'Msrtc', 'EbixCash']	133	37
+fraud	english	['Dearkcetaspirantfor', 'Congratulations', 'interview', 'salary', 'Rs36500', 'httpswame918341821714', 'forlowrankcallnowformoreinformationhubli']	145	22
+fraud	english	['Dear', 'Customer', 'Amount', 'Rs15000', 'received', 'wallet', 'Ac', 'Check', 'httpKx7inLOASNTOAZk5Tb2EnH', 'Fast', 'Loans']	125	34
+fraud	english	['Dear', 'User', 'OTP', '456398', 'Claim', 'Rs15000', 'wallet', 'Click', 'httpKx9inASPXRAKzR8ok', 'Ace', 'Sports']	114	34
+non-fraud	english	['UPDATE', 'Rs100', 'deposited', 'HDFC', 'Bank', 'One', 'Pune', 'Card', '818068XXXXXX2323', '29072024', 'Ac', 'bal', 'Rs000', 'Chip', 'bal', 'Rs11346', 'Service', 'Charges', 'Rs212', 'inclusive', 'taxes', 'Transaction', 'ID', '421114102386', 'Queries', 'Call', '02245000800']	275	82
+non-fraud	english	['Use', 'OTP', '9584', 'verify', 'Mobile', 'Number', 'GreatLearning', 'Account', 'OTP', 'valid', '10', 'minutes', 'wwwmygreatlearningcom', '9584']	146	43
+non-fraud	english	Ac 3XXXXX4181 debited Rs20 Total Bal Rs53024 CR Clr Bal Rs53024 CR Call 18003030 txn done block account card CBoI	113	0
+non-fraud	english	['Rs700', 'spent', '1', 'Transit', 'Metro', 'txns', 'HDFC', 'Bank', 'One', 'Pune', 'Card', '2323', '210325', 'Call', '02245000800', 'SMS', 'BLKOP2', 'last', '6', 'digits', '5676712', 'block']	191	67
+non-fraud	english	['Recharged', 'Rs5000', 'HDFC', 'Bank', 'One', 'Pune', 'Card', '818068XXXXXX2323', 'Date', '21032025', 'Chip', 'Bal', 'Rs5662', 'Card', 'Bal', 'Rs938', 'Txn', 'ID', '508016103968', 'Call', '02245000800']	203	64
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs20', 'Total', 'Bal', 'Rs79667', 'CR', 'Clr', 'Bal', 'Rs79667', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	174	61
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs74', 'Total', 'Bal', 'Rs81667', 'CR', 'Clr', 'Bal', 'Rs81667', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	174	61
+non-fraud	english	['waiting', 'hear', 'Click', 'wwwjiocomrzQnW9LkWV', 'share', 'feedback', 'Jio', 'network', 'help', 'serve', 'better', 'Thank', 'Team', 'Jio']	141	43
+non-fraud	english	['948845', 'One', 'Time', 'Password', 'login', 'MyGov', 'Auth', 'Please', 'keep', 'login', 'details', 'confidential', 'OTP', 'valid', '5', 'minutes', 'Team', 'MyGov']	166	55
+non-fraud	english	['444130', 'OTP', 'registration', 'Viksit', 'Bharat', 'Quiz', 'Challenge', 'Please', 'keep', 'login', 'details', 'confidential', 'OTP', 'valid', '5', 'minutes', 'Team', 'MyGov']	177	55
+non-fraud	english	['326580', 'NxtWave', 'verification', 'OTP', 'Please', 'share', 'anyone']	73	22
+non-fraud	english	['Spotify', 'code', '510121', 'Valid', '5', 'minutes']	54	19
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs15', 'Total', 'Bal', 'Rs53472', 'CR', 'Clr', 'Bal', 'Rs53472', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	174	61
+non-fraud	english	['Dear', 'Customer', 'Booking', 'TkNo4337484', 'SWARGATEPHALTAN', 'DOJSeat', 'Number', '20240913', '16', 'Rs85', 'Msrtc', 'EbixCash']	133	37
+non-fraud	english	['Dearkcetaspirantfor', 'Congratulations', 'interview', 'salary', 'Rs36500', 'httpswame918341821714', 'forlowrankcallnowformoreinformationhubli']	145	22
+non-fraud	english	['Dear', 'Customer', 'Amount', 'Rs15000', 'received', 'wallet', 'Ac', 'Check', 'httpKx7inLOASNTOAZk5Tb2EnH', 'Fast', 'Loans']	125	34
+non-fraud	english	['Dear', 'User', 'OTP', '456398', 'Claim', 'Rs15000', 'wallet', 'Click', 'httpKx9inASPXRAKzR8ok', 'Ace', 'Sports']	114	34
+non-fraud	english	['UPDATE', 'Rs10000', 'deposited', 'HDFC', 'Bank', 'One', 'Pune', 'Card', '818068XXXXXX2323', '29072024', 'Ac', 'bal', 'Rs000', 'Chip', 'bal', 'Rs11346', 'Service', 'Charges', 'Rs212', 'inclusive', 'taxes', 'Transaction', 'ID', '421114102386', 'Queries', 'Call', '02245000800']	277	82
+non-fraud	english	['Use', 'OTP', '9584', 'verify', 'Mobile', 'Number', 'GreatLearning', 'Account', 'OTP', 'valid', '10', 'minutes', 'wwwmygreatlearningcom', '9584']	146	43
+non-fraud	english	['Ac', '3XXXXX4181', 'debited', 'Rs20', 'Total', 'Bal', 'Rs53024', 'CR', 'Clr', 'Bal', 'Rs53024', 'CR', 'Call', '18003030', 'txn', 'done', 'block', 'account', 'card', 'CBoI']	174	61
+non-fraud	english	['Rs2500', 'withdrawn', 'ATM', 'HDFC', 'Bank', 'Card', '1234', 'Bal', 'Rs13500', 'Call', '02245000800']	103	34
+non-fraud	english	['Recharge', 'Rs199', 'successful', 'Airtel', 'Txn', 'ID', '9988776655']	72	22
+non-fraud	english	['Rs5000', 'credited', 'salary', 'Ac', '3XXXXX1234', 'Bal', 'Rs25000', 'CR']	76	25
+non-fraud	english	['Electricity', 'bill', 'Rs785', 'paid', 'Txn', 'ID', '33445566']	65	22
+non-fraud	english	Movie ticket Rs300 PVR txn ID 789123	36	0
+non-fraud	english	['Rs1500', 'debited', 'UPI', 'GPay', 'Txn', 'ID', '445566']	59	22
+non-fraud	english	['Train', 'ticket', 'Rs1200', 'IRCTC', 'Booking', 'ID', '999000']	65	22
+non-fraud	english	['Rs299', 'credited', 'cashback', 'Wallet', 'Bal', 'Rs450']	59	19
+non-fraud	english	['Rs2000', 'paid', 'Credit', 'Card', 'Bill', 'ID', '765432']	60	22
+non-fraud	english	['Flight', 'ticket', 'Rs5500', 'IndiGo', 'Booking', 'ID', '54321']	66	22
+non-fraud	english	['Rs180', 'Metro', 'Card', 'Recharge', 'Txn', 'ID', '890765']	61	22
+non-fraud	english	['Insurance', 'premium', 'Rs6500', 'paid', 'Txn', 'ID', '123987']	65	22
+non-fraud	english	['Rs799', 'Online', 'shopping', 'Amazon', 'Txn', 'ID', '564738']	64	22
+non-fraud	english	['Rs250', 'debited', 'food', 'delivery', 'Zomato', 'Txn', 'ID', '328712']	73	25
+non-fraud	english	['Rs3400', 'loan', 'EMI', 'debited', 'Txn', 'ID', '987654']	59	22
+non-fraud	english	['Rs400', 'added', 'wallet', 'Paytm', 'Txn', 'ID', '657483']	60	22
+non-fraud	english	['Rs600', 'credited', 'refund', 'Txn', 'ID', '112233']	54	19
+non-fraud	english	['Rs1200', 'school', 'fee', 'paid', 'Txn', 'ID', '778899']	58	22
+non-fraud	english	['Rs250', 'parking', 'fee', 'paid', 'Txn', 'ID', '998877']	58	22
+non-fraud	english	['Rs7000', 'credited', 'FD', 'interest', 'Bal', 'Rs52000']	58	19
+non-fraud	english	['Rs150', 'coffee', 'Starbucks', 'Txn', 'ID', '556677']	55	19
+non-fraud	english	['Rs2000', 'credited', 'mutual', 'fund', 'investment', 'ID', '889900']	70	22
+non-fraud	english	['Rs4500', 'deposited', 'saving', 'Ac', 'Bal', 'Rs72000']	57	19
+non-fraud	english	['Rs250', 'bus', 'ticket', 'Redbus', 'Txn', 'ID', '337788']	59	22
+non-fraud	english	['Rs1800', 'hotel', 'booking', 'Oyo', 'Txn', 'ID', '992233']	60	22
+non-fraud	english	['Rs25000', 'credited', 'loan', 'disbursement', 'Txn', 'ID', '445566']	70	22
+non-fraud	english	['Rs60', 'toll', 'tax', 'FASTag', 'Txn', 'ID', '112244']	56	22
+non-fraud	english	['Rs1250', 'furniture', 'purchase', 'IKEA', 'Txn', 'ID', '774411']	66	22
+non-fraud	english	['Rs350', 'mobile', 'bill', 'paid', 'Txn', 'ID', '667788']	58	22
+non-fraud	english	['Rs5500', 'salary', 'credited', 'Ac', '3XXXXX1234', 'Bal', 'Rs25500']	70	22
+non-fraud	english	['Rs720', 'gym', 'membership', 'paid', 'Txn', 'ID', '559988']	61	22
+non-fraud	english	['Rs250', 'movie', 'Netflix', 'subscription', 'Txn', 'ID', '224466']	68	22
+non-fraud	english	['Rs900', 'school', 'books', 'purchase', 'Txn', 'ID', '991122']	63	22
+non-fraud	english	['Rs350', 'car', 'fuel', 'HP', 'Petrol', 'Txn', 'ID', '331177']	63	25
+non-fraud	english	Rs150 grocery purchase BigBasket Txn ID 443322	46	0
+non-fraud	english	['Rs800', 'electric', 'bill', 'paid', 'Txn', 'ID', '998822']	60	22
+non-fraud	english	['Rs1000', 'gas', 'bill', 'paid', 'Txn', 'ID', '119900']	56	22
+non-fraud	english	['Rs950', 'medicine', 'purchase', 'Pharmacy', 'Txn', 'ID', '775533']	68	22
+non-fraud	english	['Rs1500', 'service', 'charges', 'debited', 'Txn', 'ID', '223344']	66	22
+non-fraud	english	['Rs5000', 'credited', 'bonus', 'salary', 'Bal', 'Rs30500']	59	19
+non-fraud	english	['Rs250', 'train', 'ticket', 'IRCTC', 'Txn', 'ID', '882299']	60	22
+non-fraud	english	['Rs1800', 'water', 'bill', 'paid', 'Txn', 'ID', '446688']	58	22
+non-fraud	english	['Rs300', 'broadband', 'bill', 'paid', 'Txn', 'ID', '117799']	61	22
+non-fraud	english	['Rs1250', 'credit', 'card', 'payment', 'Txn', 'ID', '665577']	62	22
+non-fraud	english	['Rs4000', 'rent', 'payment', 'Txn', 'ID', '990088']	52	19
+non-fraud	english	['Rs300', 'bus', 'pass', 'renewed', 'Txn', 'ID', '771155']	58	22
+non-fraud	english	['Rs2500', 'shopping', 'mall', 'debit', 'Txn', 'ID', '112277']	62	22
+non-fraud	english	['Rs1750', 'school', 'fees', 'paid', 'Txn', 'ID', '991188']	59	22
+non-fraud	english	['Rs2500', 'withdrawn', 'ATM', 'HDFC', 'Bank', 'Card', '1234', 'Bal', 'Rs13500', 'Call', '02245000800']	103	34
+non-fraud	english	['Recharge', 'Rs199', 'successful', 'Airtel', 'Txn', 'ID', '9988776655']	72	22
+non-fraud	english	['Rs5000', 'credited', 'salary', 'Ac', '3XXXXX1234', 'Bal', 'Rs25000', 'CR']	76	25
+non-fraud	english	['Electricity', 'bill', 'Rs785', 'paid', 'Txn', 'ID', '33445566']	65	22
+non-fraud	english	['Movie', 'ticket', 'Rs300', 'PVR', 'txn', 'ID', '789123']	58	22
+non-fraud	english	['Rs1500', 'debited', 'UPI', 'GPay', 'Txn', 'ID', '445566']	59	22
+non-fraud	english	['Train', 'ticket', 'Rs1200', 'IRCTC', 'Booking', 'ID', '999000']	65	22
+non-fraud	english	['Rs299', 'credited', 'cashback', 'Wallet', 'Bal', 'Rs450']	59	19
+non-fraud	english	['Rs2000', 'paid', 'Credit', 'Card', 'Bill', 'ID', '765432']	60	22
+non-fraud	english	['Flight', 'ticket', 'Rs5500', 'IndiGo', 'Booking', 'ID', '54321']	66	22
+non-fraud	english	['Rs180', 'Metro', 'Card', 'Recharge', 'Txn', 'ID', '890765']	61	22
+non-fraud	english	Insurance premium Rs6500 paid Txn ID 123987	43	0
+non-fraud	english	['Rs799', 'Online', 'shopping', 'Amazon', 'Txn', 'ID', '564738']	64	22
+non-fraud	english	['Rs250', 'debited', 'food', 'delivery', 'Zomato', 'Txn', 'ID', '328712']	73	25
+non-fraud	english	['Rs3400', 'loan', 'EMI', 'debited', 'Txn', 'ID', '987654']	59	22
+non-fraud	english	['Rs400', 'added', 'wallet', 'Paytm', 'Txn', 'ID', '657483']	60	22
+non-fraud	english	['Rs600', 'credited', 'refund', 'Txn', 'ID', '112233']	54	19
+non-fraud	english	['Rs1200', 'school', 'fee', 'paid', 'Txn', 'ID', '778899']	58	22
+non-fraud	english	['Rs250', 'parking', 'fee', 'paid', 'Txn', 'ID', '998877']	58	22
+non-fraud	english	['Rs7000', 'credited', 'FD', 'interest', 'Bal', 'Rs52000']	58	19
+non-fraud	english	['Rs150', 'coffee', 'Starbucks', 'Txn', 'ID', '556677']	55	19
+non-fraud	english	['Rs2000', 'credited', 'mutual', 'fund', 'investment', 'ID', '889900']	70	22
+non-fraud	english	['Rs4500', 'deposited', 'saving', 'Ac', 'Bal', 'Rs72000']	57	19
+non-fraud	english	['Rs250', 'bus', 'ticket', 'Redbus', 'Txn', 'ID', '337788']	59	22
+non-fraud	english	['Rs1800', 'hotel', 'booking', 'Oyo', 'Txn', 'ID', '992233']	60	22
+non-fraud	english	['Rs25000', 'credited', 'loan', 'disbursement', 'Txn', 'ID', '445566']	70	22
+non-fraud	english	['Rs60', 'toll', 'tax', 'FASTag', 'Txn', 'ID', '112244']	56	22
+non-fraud	english	['Rs1250', 'furniture', 'purchase', 'IKEA', 'Txn', 'ID', '774411']	66	22
+non-fraud	english	['Rs350', 'mobile', 'bill', 'paid', 'Txn', 'ID', '667788']	58	22
+non-fraud	english	['Rs5500', 'salary', 'credited', 'Ac', '3XXXXX1234', 'Bal', 'Rs25500']	70	22
+non-fraud	english	['Rs720', 'gym', 'membership', 'paid', 'Txn', 'ID', '559988']	61	22
+non-fraud	english	['Rs250', 'movie', 'Netflix', 'subscription', 'Txn', 'ID', '224466']	68	22
+non-fraud	english	['Rs900', 'school', 'books', 'purchase', 'Txn', 'ID', '991122']	63	22
+non-fraud	english	['Rs350', 'car', 'fuel', 'HP', 'Petrol', 'Txn', 'ID', '331177']	63	25
+non-fraud	english	['Rs150', 'grocery', 'purchase', 'BigBasket', 'Txn', 'ID', '443322']	68	22
+non-fraud	english	['Rs800', 'electric', 'bill', 'paid', 'Txn', 'ID', '998822']	60	22
+non-fraud	english	['Rs1000', 'gas', 'bill', 'paid', 'Txn', 'ID', '119900']	56	22
+non-fraud	english	['Rs950', 'medicine', 'purchase', 'Pharmacy', 'Txn', 'ID', '775533']	68	22
+non-fraud	english	['Rs1500', 'service', 'charges', 'debited', 'Txn', 'ID', '223344']	66	22
+non-fraud	english	['Rs5000', 'credited', 'bonus', 'salary', 'Bal', 'Rs30500']	59	19
+non-fraud	english	['Rs250', 'train', 'ticket', 'IRCTC', 'Txn', 'ID', '882299']	60	22
+non-fraud	english	['Rs1800', 'water', 'bill', 'paid', 'Txn', 'ID', '446688']	58	22
+non-fraud	english	['Rs300', 'broadband', 'bill', 'paid', 'Txn', 'ID', '117799']	61	22
+non-fraud	english	['Rs1250', 'credit', 'card', 'payment', 'Txn', 'ID', '665577']	62	22
+non-fraud	english	['Rs4000', 'rent', 'payment', 'Txn', 'ID', '990088']	52	19
+non-fraud	english	['Rs300', 'bus', 'pass', 'renewed', 'Txn', 'ID', '771155']	58	22
+non-fraud	english	['Rs2500', 'shopping', 'mall', 'debit', 'Txn', 'ID', '112277']	62	22
+non-fraud	english	Rs1750 school fees paid Txn ID 991188	37	0

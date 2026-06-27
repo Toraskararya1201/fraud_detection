@@ -1,0 +1,6 @@
+LABEL,TEXT,URL,EMAIL,PHONE,Category
+ham,Can you do online transaction?,No,No,No,Fake Customer Care Fraud
+ham,Your account has been refilled successfully by INR 100.00; . Your KeralaCircle prepaid account balance is Rs.101.00 ; . Your Transaction ID is KR 3567 .,No,No,No,Fake Customer Care Fraud
+Smishing,A transaction of AUD 590.3 was made with your bank account on 08/02/17 11:17:37 if unauthorised follow this link http://gommbanklogin:netbank.com,yes,No,No,Fake Customer Care Fraud
+ham,Your account has been refilled successfully by INR  &lt;DECIMAL&gt; . Your KeralaCircle prepaid account balance is Rs  &lt;DECIMAL&gt; . Your Transaction ID is KR &lt;#&gt; .,No,No,No,Fake Customer Care Fraud
+Smishing,you'hv completed a transaction for AUD 788.93 on 06/02/17 03-27-31 pm. Please follow the link if it is not done by you http://commbank.netban,yes,No,No,Fake Customer Care Fraud

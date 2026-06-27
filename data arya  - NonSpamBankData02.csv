@@ -1,0 +1,47 @@
+Message Text,Language,Type,Spam/Non-Spam
+"Your account balance is ₹12,500. Available balance ₹10,000.",English,Balance Alert,Non-Spam
+Payment of ₹500 has been credited to your account. Ref No: 12345.,English,Payment Confirmation,Non-Spam
+Your debit card ending with 1234 has been used for ₹1000 at Amazon.,English,Transaction Alert,Non-Spam
+"Your fixed deposit of ₹50,000 will mature on 15th March 2025.",English,Investment Alert,Non-Spam
+₹2000 withdrawn from your ATM. Balance: ₹8000.,English,Withdrawal Alert,Non-Spam
+₹500 cashback credited to your account for shopping.,English,Cashback,Non-Spam
+"Your loan EMI of ₹10,000 is due on 5th April.",English,Loan Reminder,Non-Spam
+"Credit Card limit increased to ₹1,00,000. Enjoy shopping!",English,Credit Limit Increase,Non-Spam
+Interest of ₹1200 credited to your savings account.,English,Interest Credit,Non-Spam
+Your new debit card PIN has been successfully set.,English,Security Notification,Non-Spam
+₹250 cashback credited for utility bill payment.,English,Cashback,Non-Spam
+"New FD offer: Earn 7.5% interest on deposits above ₹1,00,000.",English,Investment Offer,Non-Spam
+"Loan Payment Reminder: EMI of ₹10,000 due on 5th April.",English,Loan Reminder,Non-Spam
+₹500 service charge debited from your account.,English,Service Charge,Non-Spam
+"New Fixed Deposit of ₹2,00,000 has been opened successfully.",English,FD Update,Non-Spam
+Your KYC has been verified successfully.,English,KYC Update,Non-Spam
+Interest of ₹1500 credited to your savings account.,English,Interest Credit,Non-Spam
+Thank you for subscribing to our SMS banking service.,English,Subscription Confirmation,Non-Spam
+₹750 processed for LIC premium payment.,English,Insurance Payment,Non-Spam
+"Account Alert: ₹10,000 transferred to ABC Ltd.",English,Fund Transfer,Non-Spam
+Your mutual fund NAV increased by 2%.,English,Investment Update,Non-Spam
+"Credit Card Payment of ₹5,000 received. Thank you.",English,Payment Confirmation,Non-Spam
+"Your recurring deposit of ₹2,000 is now active.",English,Recurring Deposit,Non-Spam
+"Your loan of ₹5,00,000 has been approved at 8.5% interest rate.",English,Loan Approval,Non-Spam
+"तुमच्या खात्यात ₹५०० जमा झाले आहे. शिल्लक ₹१५,००० आहे.",Marathi,जमा सूचना,Non-Spam
+तुमच्या नवीन डेबिट कार्डची डिलिव्हरी यशस्वी झाली आहे.,Marathi,कार्ड डिलिव्हरी,Non-Spam
+"तुमच्या गृहकर्ज हप्त्याचा भरणा ₹१०,००० आहे.",Marathi,कर्ज हप्ता अनुस्मरण,Non-Spam
+तुमच्या खात्यात ₹२००० चा भरणा झाला आहे.,Marathi,जमा सूचना,Non-Spam
+"तुमच्या नवीन क्रेडिट कार्डला ₹१,००,००० ची मर्यादा दिली आहे.",Marathi,क्रेडिट मर्यादा,Non-Spam
+तुमच्या बचत खात्यात ₹५०० चे व्याज जमा झाले आहे.,Marathi,व्याज जमा,Non-Spam
+तुमच्या खात्यात ₹५०० क्रेडिट झाले आहे.,Marathi,जमा सूचना,Non-Spam
+तुमच्या एटीएम कार्डचा पिन यशस्वीपणे अपडेट झाला आहे.,Marathi,सुरक्षा सूचना,Non-Spam
+तुमच्या खात्यातील नवीन स्टेटमेंट आता डाउनलोड करा.,Marathi,स्टेटमेंट सूचना,Non-Spam
+"तुमच्या क्रेडिट कार्डचा ₹१०,००० चा भरणा यशस्वी झाला आहे.",Marathi,भरणा सूचना,Non-Spam
+तुमच्या गृहकर्जाची व्याज दर ७.५% पर्यंत कमी केली आहे.,Marathi,व्याज दर अपडेट,Non-Spam
+आपके खाते में ₹५००० की राशि क्रेडिट की गई है।,Hindi,जमा सूचना,Non-Spam
+"आपका होम लोन ₹२०,००,००० पर स्वीकृत हुआ है।",Hindi,लोन स्वीकृति,Non-Spam
+आपका एटीएम पिन सफलतापूर्वक बदला गया है।,Hindi,सुरक्षा सूचना,Non-Spam
+आपका डेबिट कार्ड १२३४ से ₹१००० का भुगतान हुआ है।,Hindi,लेन-देन सूचना,Non-Spam
+"क्रेडिट कार्ड लिमिट ₹१,५०,००० तक बढ़ा दी गई है।",Hindi,क्रेडिट लिमिट अपडेट,Non-Spam
+₹५००० का इनाम आपके खाते में जोड़ा गया है।,Hindi,इनाम जमा,Non-Spam
+आपके होम लोन की ब्याज दर ७.५% तक कम की गई है।,Hindi,ब्याज दर अपडेट,Non-Spam
+"आपकी मासिक ईएमआई ₹१०,००० है। भुगतान ५ अप्रैल तक करें।",Hindi,ईएमआई अनुस्मरण,Non-Spam
+"आपके खाते की शेष राशि ₹२५,००० है।",Hindi,खाता शेष राशि,Non-Spam
+आपका नया डेबिट कार्ड सफलतापूर्वक एक्टिवेट किया गया है।,Hindi,कार्ड सक्रियता,Non-Spam
+₹१५०० का ब्याज आपके सेविंग खाते में जोड़ा गया है।,Hindi,ब्याज जमा,Non-Spam

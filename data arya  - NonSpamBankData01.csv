@@ -1,0 +1,51 @@
+Message Text,Language,Type,Spam/Non-Spam
+"Your account balance is ₹12,500. Available balance ₹10,000.",English,Balance Alert,Non-Spam
+Payment of ₹500 has been credited to your account. Ref No: 12345.,English,Payment Confirmation,Non-Spam
+Your debit card ending with 1234 has been used for ₹1000 at Amazon.,English,Transaction Alert,Non-Spam
+"Your fixed deposit of ₹50,000 will mature on 15th March 2025.",English,Investment Alert,Non-Spam
+₹2000 withdrawn from your ATM. Balance: ₹8000.,English,Withdrawal Alert,Non-Spam
+"Your EMI of ₹3,000 has been debited from your account successfully.",English,EMI Payment,Non-Spam
+"Credit Card Payment of ₹5,000 received. Thank you.",English,Payment Confirmation,Non-Spam
+You have earned 500 reward points on your last transaction.,English,Reward Points,Non-Spam
+"Loan Payment Reminder: EMI of ₹10,000 due on 5th April.",English,Loan Reminder,Non-Spam
+Your bank statement for March is now available. Download here.,English,Account Statement,Non-Spam
+"Cheque of ₹12,000 cleared successfully. Available balance ₹50,000.",English,Cheque Clearance,Non-Spam
+New Credit Card Offer: 5% cashback on online purchases.,English,Promotion,Non-Spam
+"Loan Approved: ₹5,00,000 approved at 7.5% interest rate.",English,Loan Approval,Non-Spam
+New FD scheme: Get 7.2% interest on a 5-year fixed deposit.,English,Investment Offer,Non-Spam
+"₹1000 deposited into your savings account. Available balance ₹25,000.",English,Deposit Alert,Non-Spam
+Your debit card PIN has been changed successfully.,English,Security Notification,Non-Spam
+Unauthorized transaction blocked. No action needed.,English,Fraud Prevention,Non-Spam
+Your home loan interest rate has been revised to 8.1%.,English,Loan Update,Non-Spam
+"Standing Instruction: ₹2,000 transferred to ABC Mutual Fund.",English,Standing Instruction,Non-Spam
+"Credit Card limit increased to ₹1,00,000. Enjoy shopping!",English,Credit Limit Increase,Non-Spam
+New Debit Card delivered to your registered address.,English,Card Delivery,Non-Spam
+₹500 credited from cashback offer to your savings account.,English,Cashback Credit,Non-Spam
+Investment Alert: NAV of your mutual fund increased by 2%.,English,Investment Update,Non-Spam
+Service Fee of ₹15 debited from your account.,English,Service Charge,Non-Spam
+Interest of ₹1200 credited to your savings account.,English,Interest Credit,Non-Spam
+Security Alert: Login from a new device detected.,English,Security Notification,Non-Spam
+"Your loan repayment of ₹20,000 is due on 5th April.",English,Loan Reminder,Non-Spam
+"₹10,000 withdrawn from ATM at XYZ location.",English,ATM Withdrawal,Non-Spam
+₹200 cashback credited for grocery shopping.,English,Cashback,Non-Spam
+"Debit Card ending 1234 was used for ₹5,000 at Flipkart.",English,Transaction Alert,Non-Spam
+KYC Verification Successful. Thank you for updating your details.,English,KYC Update,Non-Spam
+Your account will be upgraded to premium status next month.,English,Account Upgrade,Non-Spam
+"Loan Disbursal: ₹2,00,000 disbursed to your account.",English,Loan Disbursal,Non-Spam
+₹200 charged for international debit card usage.,English,Foreign Transaction Fee,Non-Spam
+Credit Card Annual Fee of ₹500 debited from your account.,English,Annual Fee,Non-Spam
+Thank you for opening a new savings account with us.,English,Account Opening,Non-Spam
+New ATM Card activated successfully.,English,Card Activation,Non-Spam
+"Mutual Fund Investment of ₹1,00,000 processed successfully.",English,Investment Confirmation,Non-Spam
+Interest of ₹150 credited to your fixed deposit.,English,Interest Credit,Non-Spam
+Payment of ₹750 processed for LIC premium.,English,Insurance Payment,Non-Spam
+"New Fixed Deposit: ₹5,00,000 at 7% for 1 year confirmed.",English,Investment Confirmation,Non-Spam
+₹200 charged for international ATM withdrawal.,English,Foreign Transaction Fee,Non-Spam
+"Credit Card Bill of ₹25,000 is due on 5th April.",English,Payment Reminder,Non-Spam
+Mobile Banking Registered successfully.,English,Registration Confirmation,Non-Spam
+"Pre-approved loan of ₹5,00,000 available at 7.2% interest.",English,Loan Offer,Non-Spam
+Your internet banking password was changed successfully.,English,Security Alert,Non-Spam
+Thank you for registering for e-statements.,English,Registration Confirmation,Non-Spam
+"Interest of ₹2,000 credited to your recurring deposit.",English,Interest Credit,Non-Spam
+"₹1,000 cashback credited for online shopping.",English,Cashback,Non-Spam
+"Cheque bounce: ₹10,000 cheque from XYZ Ltd. returned unpaid.",English,Cheque Bounce,Non-Spam
